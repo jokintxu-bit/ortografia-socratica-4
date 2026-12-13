@@ -1,0 +1,635 @@
+[
+  {
+    "id": "ms-01",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "Mañana (inicio)",
+    "errorPattern": "Mayúscula al comienzo de una oración",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "iremos de excursión al museo de ciencias con toda la clase.",
+      "options": ["Mañana", "mañana"],
+      "correctOption": "Mañana"
+    },
+    "deducedRuleSummary": "¡Muy bien! La primera palabra de cualquier escrito u oración siempre comienza con letra mayúscula: «Mañana iremos...».",
+    "socraticTree": [
+      {
+        "id": "ms-01-s1",
+        "question": "¿En qué lugar de la oración está colocada la palabra «mañana» aquí?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al principio mismo de la oración",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En medio de la oración",
+            "isCorrect": false,
+            "gentleHint": "Mira el hueco: no hay ninguna palabra delante. ¡Es el inicio de la frase!"
+          }
+        ]
+      },
+      {
+        "id": "ms-01-s2",
+        "question": "¿Cómo se escribe siempre la primera letra de una oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En minúscula: mañana",
+            "isCorrect": false,
+            "gentleHint": "Toda frase u texto se abre siempre con letra mayúscula."
+          },
+          {
+            "id": "b",
+            "text": "En mayúscula: Mañana",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "mañana",
+      "correctWord": "Mañana",
+      "tokens": [
+        { "text": "mañana", "isErrorTarget": true, "correction": "Mañana" },
+        { "text": "presentaremos" },
+        { "text": "nuestros" },
+        { "text": "murales" },
+        { "text": "sobre" },
+        { "text": "el" },
+        { "text": "sistema" },
+        { "text": "solar", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ms-02",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "Luego (tras punto)",
+    "errorPattern": "Mayúscula después de punto",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Terminamos el experimento en el laboratorio.",
+      "sentenceAfter": "recogimos todos los materiales en su caja.",
+      "options": ["luego", "Luego"],
+      "correctOption": "Luego"
+    },
+    "deducedRuleSummary": "¡Exacto! Después de un punto (punto y seguido o punto y aparte) siempre empezamos una nueva oración con mayúscula: «...laboratorio. Luego...».",
+    "socraticTree": [
+      {
+        "id": "ms-02-s1",
+        "question": "Fíjate en el signo que aparece justo antes del hueco («...laboratorio.»). ¿Qué signo es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Un punto (.)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "Mira justo detrás de la palabra anterior: hay un punto cerrando la oración."
+          }
+        ]
+      },
+      {
+        "id": "ms-02-s2",
+        "question": "¿Cómo se escribe la primera palabra que va después de un punto?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con mayúscula: Luego",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con minúscula: luego",
+            "isCorrect": false,
+            "gentleHint": "Un punto cierra una oración y abre otra nueva, así que la siguiente palabra siempre va con mayúscula."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "luego",
+      "correctWord": "Luego",
+      "tokens": [
+        { "text": "Leímos" },
+        { "text": "un" },
+        { "text": "capítulo" },
+        { "text": "en" },
+        { "text": "silencio", "suffix": "." },
+        { "text": "luego", "isErrorTarget": true, "correction": "Luego" },
+        { "text": "comentamos" },
+        { "text": "el" },
+        { "text": "final" },
+        { "text": "en" },
+        { "text": "grupo", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ms-03",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "Bilbao (nombre propio)",
+    "errorPattern": "Mayúscula en nombres propios de lugares",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "bilbao",
+      "correctWord": "Bilbao",
+      "tokens": [
+        { "text": "El" },
+        { "text": "sábado" },
+        { "text": "paseamos" },
+        { "text": "en" },
+        { "text": "bicicleta" },
+        { "text": "por" },
+        { "text": "la" },
+        { "text": "ría" },
+        { "text": "de" },
+        { "text": "bilbao", "isErrorTarget": true, "correction": "Bilbao" },
+        { "text": "con" },
+        { "text": "nuestros" },
+        { "text": "primos", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! Los nombres propios de personas, animales, ciudades, ríos o países se escriben siempre con mayúscula inicial: Bilbao, Eneko, Ebro.",
+    "socraticTree": [
+      {
+        "id": "ms-03-s1",
+        "question": "¿Qué nombra la palabra «Bilbao» en esta oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El nombre propio de una ciudad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un objeto cualquiera (nombre común)",
+            "isCorrect": false,
+            "gentleHint": "Piensa: «ciudad» es un nombre común, pero «Bilbao» identifica a una ciudad concreta."
+          }
+        ]
+      },
+      {
+        "id": "ms-03-s2",
+        "question": "¿Con qué letra inicial se escriben todos los nombres propios (personas, ciudades, ríos, países)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con minúscula: bilbao",
+            "isCorrect": false,
+            "gentleHint": "Los nombres propios siempre destacan empezando con letra mayúscula."
+          },
+          {
+            "id": "b",
+            "text": "Con mayúscula: Bilbao",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nuestros amigos vinieron en tren hasta",
+      "sentenceAfter": "para ver el concierto.",
+      "options": ["bilbao", "Bilbao"],
+      "correctOption": "Bilbao"
+    }
+  },
+  {
+    "id": "ms-04",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "martes (minúscula)",
+    "errorPattern": "Días de la semana y meses en minúscula",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Tenemos clase de Educación Física todos los",
+      "sentenceAfter": "y los jueves.",
+      "options": ["Martes", "martes"],
+      "correctOption": "martes"
+    },
+    "deducedRuleSummary": "¡Muy bien! En español, los días de la semana y los meses del año (martes, abril, octubre) se escriben en minúscula, salvo si empiezan oración.",
+    "socraticTree": [
+      {
+        "id": "ms-04-s1",
+        "question": "En inglés los días van en mayúscula, pero estamos escribiendo en español. ¿Está «martes» al principio de la frase o en medio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Está en medio de la frase",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Está justo al principio o tras un punto",
+            "isCorrect": false,
+            "gentleHint": "Mira las palabras de delante: no hay ningún punto antes de «martes»."
+          }
+        ]
+      },
+      {
+        "id": "ms-04-s2",
+        "question": "En español, los días de la semana, meses y estaciones en medio de una oración se escriben en minúscula. ¿Cuál elegimos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Martes",
+            "isCorrect": false,
+            "gentleHint": "¡Cuidado con la trampa del inglés! En español lunes, martes, enero o verano van en minúscula."
+          },
+          {
+            "id": "b",
+            "text": "martes",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "Martes",
+      "correctWord": "martes",
+      "tokens": [
+        { "text": "El" },
+        { "text": "próximo" },
+        { "text": "Martes", "isErrorTarget": true, "correction": "martes" },
+        { "text": "haremos" },
+        { "text": "un" },
+        { "text": "taller" },
+        { "text": "de" },
+        { "text": "robótica" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "aula", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ms-05",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "¿Dónde (signo inicial ¿)",
+    "errorPattern": "Signos de interrogación dobles (¿...?)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "has guardado los rotuladores fluorescentes?",
+      "options": ["¿Dónde", "Dónde"],
+      "correctOption": "¿Dónde"
+    },
+    "deducedRuleSummary": "¡Estupendo! En español las preguntas siempre llevan dos signos de interrogación: uno de apertura al principio (¿) y otro de cierre al final (?).",
+    "socraticTree": [
+      {
+        "id": "ms-05-s1",
+        "question": "Mira el final de la oración: termina con «?». ¿Qué clase de oración es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Es una pregunta directa (interrogativa)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una afirmación normal",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en el signo «?» del final y en que alguien pide información."
+          }
+        ]
+      },
+      {
+        "id": "ms-05-s2",
+        "question": "En español, para avisar al lector desde el comienzo de que empieza una pregunta, ¿qué signo obligatorio ponemos al principio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ninguno, basta con el del final",
+            "isCorrect": false,
+            "gentleHint": "Eso pasa en inglés, pero en español los signos de interrogación siempre son pareja: ¿ y ?."
+          },
+          {
+            "id": "b",
+            "text": "El signo de apertura «¿»: ¿Dónde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "quedamos esta tarde para practicar patinaje?",
+      "options": ["Dónde", "¿Dónde"],
+      "correctOption": "¿Dónde"
+    }
+  },
+  {
+    "id": "ms-06",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "¡Qué (signo inicial ¡)",
+    "errorPattern": "Signos de exclamación dobles (¡...!)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "alegría verte otra vez después del verano!",
+      "options": ["Qué", "¡Qué"],
+      "correctOption": "¡Qué"
+    },
+    "deducedRuleSummary": "¡Genial! En español las exclamaciones expresan sorpresa o emoción y siempre llevan signo de apertura (¡) al principio y de cierre (!) al final.",
+    "socraticTree": [
+      {
+        "id": "ms-06-s1",
+        "question": "Observa el signo «!» al final de la frase. ¿Qué expresa esta oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Emoción o sorpresa (es una oración exclamativa)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una pregunta",
+            "isCorrect": false,
+            "gentleHint": "El signo «!» expresa alegría, asombro o entusiasmo: es una exclamación."
+          }
+        ]
+      },
+      {
+        "id": "ms-06-s2",
+        "question": "¿Qué signo debemos colocar obligatoriamente al comienzo de una exclamación en español?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El signo de apertura «¡»: ¡Qué",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No hace falta signo al principio",
+            "isCorrect": false,
+            "gentleHint": "En español ¡ y ! siempre trabajan en equipo para marcar dónde empieza y termina la exclamación."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "golazo ha metido nuestro equipo en el último minuto!",
+      "options": ["¡Qué", "Qué"],
+      "correctOption": "¡Qué"
+    }
+  },
+  {
+    "id": "ms-07",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "sorpresa! (sin punto tras !)",
+    "errorPattern": "No escribir punto después de ? o !",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al abrir la caja todos gritamos: ¡Qué gran",
+      "sentenceAfter": "Nadie esperaba ver un cachorro dentro.",
+      "options": ["sorpresa!", "sorpresa!."],
+      "correctOption": "sorpresa!"
+    },
+    "deducedRuleSummary": "¡Fantástico! Los signos de cierre «?» y «!» ya llevan su propio puntito abajo, así que NUNCA escribimos otro punto detrás de ellos.",
+    "socraticTree": [
+      {
+        "id": "ms-07-s1",
+        "question": "Mira de cerca la forma de los signos «?» y «!». ¿Qué tienen ya dibujado en su parte inferior?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ya tienen un punto abajo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No tienen ningún punto",
+            "isCorrect": false,
+            "gentleHint": "Fíjate bien en «!» y «?»: ese puntito de abajo funciona como punto final."
+          }
+        ]
+      },
+      {
+        "id": "ms-07-s2",
+        "question": "Por eso, detrás de «!» o de «?» nunca añadimos otro punto. ¿Cuál está bien escrita?",
+        "options": [
+          {
+            "id": "a",
+            "text": "sorpresa!.",
+            "isCorrect": false,
+            "gentleHint": "Ahí habría dos puntos seguidos. ¡Con el punto que trae «!» es suficiente!"
+          },
+          {
+            "id": "b",
+            "text": "sorpresa!",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cuando vimos la tarta de chocolate exclamamos: ¡Menuda",
+      "sentenceAfter": "Era exactamente nuestro sabor favorito.",
+      "options": ["sorpresa!.", "sorpresa!"],
+      "correctOption": "sorpresa!"
+    }
+  },
+  {
+    "id": "ms-08",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "peras, manzanas y plátanos",
+    "errorPattern": "Uso de la coma en enumeraciones",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la frutería compramos",
+      "sentenceAfter": "para hacer una macedonia.",
+      "options": ["peras, manzanas y plátanos", "peras manzanas, y plátanos"],
+      "correctOption": "peras, manzanas y plátanos"
+    },
+    "deducedRuleSummary": "¡Muy bien! En una enumeración separamos los elementos con coma, y delante del último elemento escribimos «y» sin coma: peras, manzanas y plátanos.",
+    "socraticTree": [
+      {
+        "id": "ms-08-s1",
+        "question": "Estamos haciendo una lista (enumeración) de tres frutas. ¿Cómo separamos los dos primeros elementos («peras» y «manzanas»)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con una coma: «peras, manzanas»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin ningún signo entre medias",
+            "isCorrect": false,
+            "gentleHint": "Sin coma parecerían una sola cosa. La coma hace una pequeña pausa entre cada elemento."
+          }
+        ]
+      },
+      {
+        "id": "ms-08-s2",
+        "question": "Y delante de la «y» que introduce el último elemento («y plátanos»), ¿ponemos coma o ya hace la unión la «y»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ponemos coma antes de la «y»",
+            "isCorrect": false,
+            "gentleHint": "En una lista sencilla, la «y» sustituye a la última coma."
+          },
+          {
+            "id": "b",
+            "text": "No ponemos coma antes de la «y»: peras, manzanas y plátanos",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Para el picnic del parque llevamos",
+      "sentenceAfter": "en la cesta.",
+      "options": ["peras manzanas, y plátanos", "peras, manzanas y plátanos"],
+      "correctOption": "peras, manzanas y plátanos"
+    }
+  },
+  {
+    "id": "ms-09",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "Lucía, (coma vocativa)",
+    "errorPattern": "Coma para separar a la persona a quien llamamos",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "pásame la regla por favor.",
+      "options": ["Lucía", "Lucía,"],
+      "correctOption": "Lucía,"
+    },
+    "deducedRuleSummary": "¡Perfecto! Cuando nos dirigimos directamente a alguien por su nombre, siempre lo separamos del resto de la oración con una coma: «Lucía, pásame la regla».",
+    "socraticTree": [
+      {
+        "id": "ms-09-s1",
+        "question": "En esta frase, ¿estamos hablando SOBRE Lucía o llamando directamente a Lucía para pedirle algo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Estamos llamando directamente a Lucía",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Estamos contando algo sobre ella a otra persona",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en «pásame»: le estamos hablando a ella cara a cara."
+          }
+        ]
+      },
+      {
+        "id": "ms-09-s2",
+        "question": "Para marcar la pequeña pausa después de llamar a una persona por su nombre, ¿qué signo usamos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma detrás del nombre: «Lucía,»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ningún signo: «Lucía»",
+            "isCorrect": false,
+            "gentleHint": "Sin coma se lee todo de golpe. Siempre aislamos con coma a quien llamamos: «Lucía, pásame...»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "",
+      "sentenceAfter": "¿me prestas el sacapuntas un momento?",
+      "options": ["Lucía,", "Lucía"],
+      "correctOption": "Lucía,"
+    }
+  },
+  {
+    "id": "ms-10",
+    "moduleId": "mayusculas-signos-basicos",
+    "targetWord": "dibujo. Después (punto y seguido)",
+    "errorPattern": "Punto y seguido para separar oraciones completas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Acabamos nuestro",
+      "sentenceAfter": "colgamos los carteles en el pasillo.",
+      "options": ["dibujo. Después", "dibujo, después"],
+      "correctOption": "dibujo. Después"
+    },
+    "deducedRuleSummary": "¡Enhorabuena! Cuando termina una idea u oración completa y empieza otra distinta, usamos punto y seguido (y mayúscula después): «Acabamos nuestro dibujo. Después colgamos...».",
+    "socraticTree": [
+      {
+        "id": "ms-10-s1",
+        "question": "Lee la primera parte: «Acabamos nuestro dibujo». ¿Tiene sentido completo por sí sola?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, ya es una oración completa con su verbo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, es parte de una lista de objetos",
+            "isCorrect": false,
+            "gentleHint": "Fíjate: tiene sujeto y verbo («acabamos nuestro dibujo»). Luego empieza otra acción distinta."
+          }
+        ]
+      },
+      {
+        "id": "ms-10-s2",
+        "question": "¿Qué signo usamos para separar dos oraciones completas distintas dentro del mismo párrafo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma seguida de minúscula: «dibujo, después»",
+            "isCorrect": false,
+            "gentleHint": "La coma sirve para pausas breves o listas, no para unir dos oraciones completas independientes."
+          },
+          {
+            "id": "b",
+            "text": "Punto y seguido y mayúscula: «dibujo. Después»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Coloreamos todo el",
+      "sentenceAfter": "limpiamos los pinceles con agua.",
+      "options": ["dibujo, después", "dibujo. Después"],
+      "correctOption": "dibujo. Después"
+    }
+  }
+]

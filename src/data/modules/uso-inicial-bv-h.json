@@ -1,0 +1,692 @@
+[
+  {
+    "id": "bh-01",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "jugaba",
+    "errorPattern": "Pretérito imperfecto en -aba (B)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cuando era pequeño, mi hermano siempre",
+      "sentenceAfter": "a construir castillos de arena.",
+      "options": ["jugava", "jugaba"],
+      "correctOption": "jugaba"
+    },
+    "deducedRuleSummary": "¡Muy bien! Todos los verbos en pasado terminados en -aba, -abas, -ábamos, -abais y -aban se escriben siempre con «b»: jugaba.",
+    "socraticTree": [
+      {
+        "id": "bh-01-s1",
+        "question": "¿De qué verbo viene «jugaba» y en qué tiempo ocurre la acción?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «jugar» (acabado en -ar), en pasado",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «vivir», en futuro",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en la frase: «Cuando era pequeño...» habla de algo que hacía antes, del verbo jugar."
+          }
+        ]
+      },
+      {
+        "id": "bh-01-s2",
+        "question": "Los verbos acabados en -ar forman este pasado con la terminación -aba (saltaba, pintaba, jugaba). ¿Con qué letra va siempre «-aba»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre con «b»: jugaba",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «v»: jugava",
+            "isCorrect": false,
+            "gentleHint": "Piensa en «cantaba», «soñaba» o «nadaba». ¡Todas las terminaciones -aba llevan «b»!"
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "jugava",
+      "correctWord": "jugaba",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "recreo" },
+        { "text": "Sofía" },
+        { "text": "jugava", "isErrorTarget": true, "correction": "jugaba" },
+        { "text": "al" },
+        { "text": "escondite" },
+        { "text": "con" },
+        { "text": "sus" },
+        { "text": "amigos", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-02",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "caminábamos",
+    "errorPattern": "Pretérito imperfecto en -ábamos (B)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Todos los domingos",
+      "sentenceAfter": "por el paseo junto a la ría.",
+      "options": ["caminábamos", "caminávamos"],
+      "correctOption": "caminábamos"
+    },
+    "deducedRuleSummary": "¡Genial! La terminación «-ábamos» pertenece a la familia de pasados en «-aba» de los verbos en -ar, así que siempre lleva «b»: caminábamos.",
+    "socraticTree": [
+      {
+        "id": "bh-02-s1",
+        "question": "¿A qué verbo pertenece esta forma y cómo acaba su infinitivo?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al verbo «caminar» (termina en -ar)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Al verbo «venir» (termina en -ir)",
+            "isCorrect": false,
+            "gentleHint": "Significa que íbamos andando: viene del verbo «caminar»."
+          }
+        ]
+      },
+      {
+        "id": "bh-02-s2",
+        "question": "Como es un pasado en -ábamos (de la familia -aba, -abas, -ábamos, -aban), ¿qué letra debemos escribir?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«v»: caminávamos",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la norma: toda la serie -aba / -abas / -ábamos / -aban se escribe con «b»."
+          },
+          {
+            "id": "b",
+            "text": "«b»: caminábamos",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "caminávamos",
+      "correctWord": "caminábamos",
+      "tokens": [
+        { "text": "Mientras" },
+        { "text": "caminávamos", "isErrorTarget": true, "correction": "caminábamos" },
+        { "text": "por" },
+        { "text": "el" },
+        { "text": "bosque" },
+        { "text": "escuchamos" },
+        { "text": "un" },
+        { "text": "pájaro" },
+        { "text": "carpintero", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-03",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "iba",
+    "errorPattern": "Pretérito imperfecto del verbo ir (B)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "iva",
+      "correctWord": "iba",
+      "tokens": [
+        { "text": "El" },
+        { "text": "curso" },
+        { "text": "pasado" },
+        { "text": "Lucas" },
+        { "text": "iva", "isErrorTarget": true, "correction": "iba" },
+        { "text": "a" },
+        { "text": "natación" },
+        { "text": "los" },
+        { "text": "jueves", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Exacto! Igual que los pasados en -aba, todas las formas del pasado del verbo «ir» (iba, ibas, íbamos, ibais, iban) se escriben siempre con «b».",
+    "socraticTree": [
+      {
+        "id": "bh-03-s1",
+        "question": "¿De qué verbo procede la forma «iba» en esta oración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «ir» en pasado",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Del verbo «ver» en presente",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en el sentido: antes iba a clase o al parque. Es el pasado del verbo «ir»."
+          }
+        ]
+      },
+      {
+        "id": "bh-03-s2",
+        "question": "El pasado del verbo «ir» (iba, ibas, íbamos, iban) sigue la misma regla que -aba. ¿Con qué letra se escribe?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «v»: iva",
+            "isCorrect": false,
+            "gentleHint": "Aunque «voy» y «vamos» van con «v», en pasado el verbo «ir» siempre usa «b»: iba, iban."
+          },
+          {
+            "id": "b",
+            "text": "Con «b»: iba",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cuando empezó a llover, María",
+      "sentenceAfter": "de camino a la biblioteca.",
+      "options": ["iba", "iva"],
+      "correctOption": "iba"
+    }
+  },
+  {
+    "id": "bh-04",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "abrigo",
+    "errorPattern": "Grupo consonántico BR (siempre B)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Como hoy hace frío en Bilbao, me puse el",
+      "sentenceAfter": "antes de salir de casa.",
+      "options": ["avrigo", "abrigo"],
+      "correctOption": "abrigo"
+    },
+    "deducedRuleSummary": "¡Estupendo! Delante de cualquier consonante (como en los grupos «br» y «bl») se escribe SIEMPRE «b» y nunca «v»: abrigo, brazo, brújula.",
+    "socraticTree": [
+      {
+        "id": "bh-04-s1",
+        "question": "Mira la letra que va justo detrás del sonido /b/ en «a_rigo». ¿Es una vocal o la consonante «r»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Es la consonante «r»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una vocal",
+            "isCorrect": false,
+            "gentleHint": "Escucha la sílaba del medio: a - BRI - go. Justo detrás del sonido /b/ viene la «r»."
+          }
+        ]
+      },
+      {
+        "id": "bh-04-s2",
+        "question": "En español, delante de «r» o de «l» (br / bl), ¿qué letra escribimos SIEMPRE?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «b» (br): abrigo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Puede ir con «v» (vr): avrigo",
+            "isCorrect": false,
+            "gentleHint": "En español nunca existen «vr» ni «vl». ¡Siempre van «br» y «bl»!"
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "avrigo",
+      "correctWord": "abrigo",
+      "tokens": [
+        { "text": "Colgué" },
+        { "text": "mi" },
+        { "text": "avrigo", "isErrorTarget": true, "correction": "abrigo" },
+        { "text": "amarillo" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "percha" },
+        { "text": "del" },
+        { "text": "pasillo", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-05",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "pueblo",
+    "errorPattern": "Grupo consonántico BL (siempre B)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En vacaciones visitamos el pequeño",
+      "sentenceAfter": "donde nacieron mis abuelos.",
+      "options": ["pueblo", "puevlo"],
+      "correctOption": "pueblo"
+    },
+    "deducedRuleSummary": "¡Bravo! Delante de «l» siempre se escribe «b» (grupo «bl»): pueblo, blanco, tabla, hablar.",
+    "socraticTree": [
+      {
+        "id": "bh-05-s1",
+        "question": "Fíjate en la consonante que sigue al sonido /b/ en «pue_lo». ¿Qué letra es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La consonante «l»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «o»",
+            "isCorrect": false,
+            "gentleHint": "Pronuncia la segunda sílaba despacio: «BLO». Justo después del sonido /b/ viene la «l»."
+          }
+        ]
+      },
+      {
+        "id": "bh-05-s2",
+        "question": "Delante de «l» o de «r», ¿se escribe «b» o «v»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «v»: puevlo",
+            "isCorrect": false,
+            "gentleHint": "Recuerda que en español no existe «vl»: siempre escribimos «bl» y «br»."
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «b»: pueblo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "puevlo",
+      "correctWord": "pueblo",
+      "tokens": [
+        { "text": "La" },
+        { "text": "plaza" },
+        { "text": "del" },
+        { "text": "puevlo", "isErrorTarget": true, "correction": "pueblo" },
+        { "text": "se" },
+        { "text": "llenó" },
+        { "text": "de" },
+        { "text": "música" },
+        { "text": "y" },
+        { "text": "farolillos", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-06",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "suave",
+    "errorPattern": "Adjetivos terminados en -ave, -eve, -ivo (V)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El pelaje del conejo que acariciamos en la granja era muy",
+      "sentenceAfter": "al tacto.",
+      "options": ["suabe", "suave"],
+      "correctOption": "suave"
+    },
+    "deducedRuleSummary": "¡Fantástico! Los adjetivos que describen cualidades y terminan en -ave, -avo, -eva, -eve, -evo, -iva o -ivo se escriben con «v»: suave, nuevo, breve, deportivo.",
+    "socraticTree": [
+      {
+        "id": "bh-06-s1",
+        "question": "¿Qué clase de palabra es «suave» cuando describe cómo es una manta o un pelaje?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Un adjetivo que describe una cualidad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un verbo en pasado acabado en -aba",
+            "isCorrect": false,
+            "gentleHint": "«Suave» nos dice cómo es algo (como «nuevo» o «breve»): es un adjetivo."
+          }
+        ]
+      },
+      {
+        "id": "bh-06-s2",
+        "question": "Los adjetivos acabados en -ave, -eve, -evo, -ivo (como «nuevo», «breve» o «activo») van con «v». ¿Cómo se escribe «suave»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «v»: suave",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «b»: suabe",
+            "isCorrect": false,
+            "gentleHint": "Compara con otros adjetivos de la misma regla: nuevo, breve, octavo, suave. ¡Todos llevan «v»!"
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "suabe",
+      "correctWord": "suave",
+      "tokens": [
+        { "text": "Por" },
+        { "text": "la" },
+        { "text": "tarde" },
+        { "text": "sopló" },
+        { "text": "una" },
+        { "text": "brisa" },
+        { "text": "suabe", "isErrorTarget": true, "correction": "suave" },
+        { "text": "junto" },
+        { "text": "a" },
+        { "text": "la" },
+        { "text": "costa", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-07",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "hielo",
+    "errorPattern": "Palabras que empiezan por HIE- (H)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El agua del charco se congeló durante la noche y se volvió",
+      "sentenceAfter": "muy resbaladizo.",
+      "options": ["hielo", "ielo"],
+      "correctOption": "hielo"
+    },
+    "deducedRuleSummary": "¡Muy bien! Todas las palabras que empiezan por los sonidos «hie-» o «hue-» se escriben siempre con «h» inicial: hielo, hierba, huevo, huerta.",
+    "socraticTree": [
+      {
+        "id": "bh-07-s1",
+        "question": "Escucha cómo empieza la palabra «hielo». ¿Con qué grupo de sonidos comienza?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con el diptongo «ie-» (hie-)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con el sonido «e-»",
+            "isCorrect": false,
+            "gentleHint": "Escucha con atención las dos vocales juntas al principio: IE-lo."
+          }
+        ]
+      },
+      {
+        "id": "bh-07-s2",
+        "question": "Aunque la «h» es muda, todas las palabras que empiezan por hie- o hue- llevan «h». ¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ielo",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la pista: delante de «ie-» o «ue-» al empezar palabra siempre aparece la «h»."
+          },
+          {
+            "id": "b",
+            "text": "hielo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "ielo",
+      "correctWord": "hielo",
+      "tokens": [
+        { "text": "Pusimos" },
+        { "text": "dos" },
+        { "text": "cubitos" },
+        { "text": "de" },
+        { "text": "ielo", "isErrorTarget": true, "correction": "hielo" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "jarra" },
+        { "text": "de" },
+        { "text": "limonada", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-08",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "hierba",
+    "errorPattern": "Palabras que empiezan por HIE- (H)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "ierba",
+      "correctWord": "hierba",
+      "tokens": [
+        { "text": "Después" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "lluvia," },
+        { "text": "la" },
+        { "text": "ierba", "isErrorTarget": true, "correction": "hierba" },
+        { "text": "del" },
+        { "text": "parque" },
+        { "text": "estaba" },
+        { "text": "muy" },
+        { "text": "verde", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Perfecto! «Hierba» empieza por el grupo «hie-», así que lleva siempre «h» al principio (como hielo o hierro).",
+    "socraticTree": [
+      {
+        "id": "bh-08-s1",
+        "question": "¿Con qué dos vocales juntas empieza el sonido de «hierba»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «ie-» (hie-)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «ua-»",
+            "isCorrect": false,
+            "gentleHint": "Pronúncialo despacio: HIER-ba. Empieza igual que «hielo» y «hierro»."
+          }
+        ]
+      },
+      {
+        "id": "bh-08-s2",
+        "question": "Si una palabra comienza por «hie-», ¿qué letra muda debemos escribir al inicio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Ninguna: ierba",
+            "isCorrect": false,
+            "gentleHint": "La regla de oro de la H dice: todas las palabras que empiezan por hie- o hue- llevan «h»."
+          },
+          {
+            "id": "b",
+            "text": "La «h»: hierba",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nos tumbamos sobre la",
+      "sentenceAfter": "fresca para leer un cómic a la sombra.",
+      "options": ["ierba", "hierba"],
+      "correctOption": "hierba"
+    }
+  },
+  {
+    "id": "bh-09",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "huella",
+    "errorPattern": "Palabras que empiezan por HUE- (H)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Junto al río descubrimos la",
+      "sentenceAfter": "de un zorro marcada en el barro.",
+      "options": ["uella", "huella"],
+      "correctOption": "huella"
+    },
+    "deducedRuleSummary": "¡Genial! Todas las palabras que empiezan por «hue-» se escriben con «h» inicial: huella, hueso, huevo, hueco.",
+    "socraticTree": [
+      {
+        "id": "bh-09-s1",
+        "question": "¿Con qué grupo de vocales empieza al pronunciar la palabra «huella»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «ue-» (hue-)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «oi-»",
+            "isCorrect": false,
+            "gentleHint": "Dilo en voz alta: HUE-lla. Empieza igual que «huevo» y «hueso»."
+          }
+        ]
+      },
+      {
+        "id": "bh-09-s2",
+        "question": "¿Cómo se escriben siempre las palabras que comienzan por «hue-»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «h» inicial: huella",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Sin «h»: uella",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la norma de «hie-» y «hue-»: siempre llevan «h» al principio."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "uella",
+      "correctWord": "huella",
+      "tokens": [
+        { "text": "La" },
+        { "text": "ola" },
+        { "text": "borró" },
+        { "text": "la" },
+        { "text": "uella", "isErrorTarget": true, "correction": "huella" },
+        { "text": "de" },
+        { "text": "mis" },
+        { "text": "zapatillas" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "arena", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "bh-10",
+    "moduleId": "uso-inicial-bv-h",
+    "targetWord": "huerto",
+    "errorPattern": "Palabras que empiezan por HUE- (H)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "uerto",
+      "correctWord": "huerto",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "uerto", "isErrorTarget": true, "correction": "huerto" },
+        { "text": "del" },
+        { "text": "colegio" },
+        { "text": "plantamos" },
+        { "text": "lechugas" },
+        { "text": "y" },
+        { "text": "tomates", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Enhorabuena! Como «huerto» empieza por «hue-», siempre se escribe con «h» inicial, igual que «huerta», «hueso» y «huella».",
+    "socraticTree": [
+      {
+        "id": "bh-10-s1",
+        "question": "Escucha el principio de la palabra «huerto». ¿Con qué diptongo comienza?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «ue-» (hue-)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «au-»",
+            "isCorrect": false,
+            "gentleHint": "Escucha el primer golpe de voz: HUER-to. Empieza con «ue»."
+          }
+        ]
+      },
+      {
+        "id": "bh-10-s2",
+        "question": "Entonces, aplicando la regla de «hie-» y «hue-», ¿cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "uerto",
+            "isCorrect": false,
+            "gentleHint": "¡No te olvides de la «h» muda delante de «ue-»!"
+          },
+          {
+            "id": "b",
+            "text": "huerto",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Regamos las fresas del",
+      "sentenceAfter": "escolar cada miércoles por la mañana.",
+      "options": ["huerto", "uerto"],
+      "correctOption": "huerto"
+    }
+  }
+]
+

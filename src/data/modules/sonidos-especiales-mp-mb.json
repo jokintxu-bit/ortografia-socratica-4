@@ -1,0 +1,687 @@
+[
+  {
+    "id": "se-01",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "queso",
+    "errorPattern": "Sonido /k/ con QU ante e, i",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Para el almuerzo del recreo traje un bocadillo de",
+      "sentenceAfter": "y tomate fresco.",
+      "options": ["queso", "ceso"],
+      "correctOption": "queso"
+    },
+    "deducedRuleSummary": "¡Muy bien! El sonido fuerte /k/ se escribe con «c» ante a, o, u (ca, co, cu) y con «qu» ante e, i (que, qui): queso.",
+    "socraticTree": [
+      {
+        "id": "se-01-s1",
+        "question": "¿Qué sonido escuchas al principio de «queso»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El sonido fuerte /k/ (como en «casa» y «coco»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "El sonido suave /z/ (como en «cereza»)",
+            "isCorrect": false,
+            "gentleHint": "Pronúncialo despacio: «KE-so». Es el mismo sonido fuerte de «cama»."
+          }
+        ]
+      },
+      {
+        "id": "se-01-s2",
+        "question": "Delante de la vocal «e», ¿cómo escribimos ese sonido fuerte /k/?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «c» («ce»)",
+            "isCorrect": false,
+            "gentleHint": "Si pones «ce», suena como en «cena» o «cereza», ¡no suena /k/!"
+          },
+          {
+            "id": "b",
+            "text": "Con «qu» («que»): queso",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "ceso",
+      "correctWord": "queso",
+      "tokens": [
+        { "text": "El" },
+        { "text": "ratón" },
+        { "text": "del" },
+        { "text": "cuento" },
+        { "text": "encontró" },
+        { "text": "un" },
+        { "text": "trozo" },
+        { "text": "de" },
+        { "text": "ceso", "isErrorTarget": true, "correction": "queso" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "cocina", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-02",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "cepillo",
+    "errorPattern": "Sonido /z/ con C ante e, i (za, ce, ci, zo, zu)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Después de desayunar siempre busco mi",
+      "sentenceAfter": "de dientes en el baño.",
+      "options": ["zepillo", "cepillo"],
+      "correctOption": "cepillo"
+    },
+    "deducedRuleSummary": "¡Exacto! El sonido /z/ se escribe con «z» delante de a, o, u (za, zo, zu) y con «c» delante de e, i (ce, ci): cepillo.",
+    "socraticTree": [
+      {
+        "id": "se-02-s1",
+        "question": "Mira la vocal que va justo después del primer sonido en «cepillo». ¿Cuál es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «e»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «a»",
+            "isCorrect": false,
+            "gentleHint": "Escucha el principio: «CE-pillo». La primera vocal es la «e»."
+          }
+        ]
+      },
+      {
+        "id": "se-02-s2",
+        "question": "Recuerda la familia za - ce - ci - zo - zu. Delante de «e» y de «i», ¿qué letra usamos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «z» (zepillo)",
+            "isCorrect": false,
+            "gentleHint": "La «z» va con a, o, u (zapato, zorro, zumo). Con e, i usamos la «c»."
+          },
+          {
+            "id": "b",
+            "text": "La «c» (cepillo)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "zepillo",
+      "correctWord": "cepillo",
+      "tokens": [
+        { "text": "La" },
+        { "text": "peluquera" },
+        { "text": "peinó" },
+        { "text": "su" },
+        { "text": "flequillo" },
+        { "text": "con" },
+        { "text": "un" },
+        { "text": "zepillo", "isErrorTarget": true, "correction": "cepillo" },
+        { "text": "azul", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-03",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "lápices",
+    "errorPattern": "Plural de palabras acabadas en -z cambia a -ces",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "lápizes",
+      "correctWord": "lápices",
+      "tokens": [
+        { "text": "Saqué" },
+        { "text": "todos" },
+        { "text": "mis" },
+        { "text": "lápizes", "isErrorTarget": true, "correction": "lápices" },
+        { "text": "de" },
+        { "text": "colores" },
+        { "text": "para" },
+        { "text": "dibujar", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! Las palabras terminadas en «-z» (lápiz, pez, luz) cambian la «z» por «c» en plural porque ahora va delante de «e»: lápices, peces, luces.",
+    "socraticTree": [
+      {
+        "id": "se-03-s1",
+        "question": "En singular escribimos «lápiz» con «z» al final. Al pasar a plural, ¿qué vocal aparece detrás de ese sonido?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La vocal «e» (-es)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La vocal «o» (-os)",
+            "isCorrect": false,
+            "gentleHint": "Di el plural despacio: lá-pi-CES. Después del sonido /z/ viene la «e»."
+          }
+        ]
+      },
+      {
+        "id": "se-03-s2",
+        "question": "Como delante de «e» escribimos «c» (y no «z»), ¿cómo queda el plural de «lápiz»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "lápizes",
+            "isCorrect": false,
+            "gentleHint": "Recuerda za-ce-ci-zo-zu: ante «e» la «z» siempre se transforma en «c»."
+          },
+          {
+            "id": "b",
+            "text": "lápices",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el estuche guardo doce",
+      "sentenceAfter": "muy bien afilados para Plástica.",
+      "options": ["lápices", "lápizes"],
+      "correctOption": "lápices"
+    }
+  },
+  {
+    "id": "se-04",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "guitarra",
+    "errorPattern": "Sonido /g/ suave con GU ante e, i",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la clase de Música aprendimos a tocar la",
+      "sentenceAfter": "española.",
+      "options": ["gitarra", "guitarra"],
+      "correctOption": "guitarra"
+    },
+    "deducedRuleSummary": "¡Genial! Para que la «g» suene suave delante de «e» o «i», necesitamos una «u» muda en medio: gue, gui (guitarra, juguete).",
+    "socraticTree": [
+      {
+        "id": "se-04-s1",
+        "question": "Escucha cómo suena el principio de «guitarra». ¿Suena suave (como «gato») o fuerte (como «girasol»)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suave, como en «gato» y «gusano»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Fuerte, como en «girasol» y «jirafa»",
+            "isCorrect": false,
+            "gentleHint": "Di «guitarra» en voz alta. No suena «jitarra», sino suave: GUI-tarra."
+          }
+        ]
+      },
+      {
+        "id": "se-04-s2",
+        "question": "Delante de la vocal «i», ¿qué necesita la «g» para sonar suave?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Nada, se escribe «gi»",
+            "isCorrect": false,
+            "gentleHint": "Si escribes «gi», sonaría fuerte como en «gigante» o «girasol»."
+          },
+          {
+            "id": "b",
+            "text": "Una «u» muda en medio («gui»): guitarra",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "gitarra",
+      "correctWord": "guitarra",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "hermana" },
+        { "text": "ensaya" },
+        { "text": "una" },
+        { "text": "canción" },
+        { "text": "con" },
+        { "text": "su" },
+        { "text": "gitarra", "isErrorTarget": true, "correction": "guitarra" },
+        { "text": "nueva", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-05",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "pingüino",
+    "errorPattern": "Diéresis en GÜI para pronunciar la u",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el documental de la Antártida vimos un",
+      "sentenceAfter": "deslizándose sobre el hielo.",
+      "options": ["pingüino", "pinguino"],
+      "correctOption": "pingüino"
+    },
+    "deducedRuleSummary": "¡Fantástico! Cuando queremos que la «u» suene en las sílabas «güe» y «güi», colocamos dos puntitos llamados diéresis encima de la «u»: pingüino.",
+    "socraticTree": [
+      {
+        "id": "se-05-s1",
+        "question": "Pronuncia despacio «pin-GÜI-no». ¿Se oye la letra «u» o es muda como en «guitarra»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí se oye claramente la «u» (güi)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es muda, decimos «pingino»",
+            "isCorrect": false,
+            "gentleHint": "Escúchate al decirlo: decimos «pin-GU-i-no», ¡la «u» sí suena!"
+          }
+        ]
+      },
+      {
+        "id": "se-05-s2",
+        "question": "¿Qué signo ponemos sobre la «u» en «gue / gui» para avisar de que sí debe pronunciarse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La diéresis (dos puntitos): pingüino",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Ningún signo: pinguino",
+            "isCorrect": false,
+            "gentleHint": "Sin los dos puntitos (diéresis), la «u» sería muda y se leería «pingino»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "pinguino",
+      "correctWord": "pingüino",
+      "tokens": [
+        { "text": "El" },
+        { "text": "pequeño" },
+        { "text": "pinguino", "isErrorTarget": true, "correction": "pingüino" },
+        { "text": "nadó" },
+        { "text": "muy" },
+        { "text": "rápido" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "mar", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-06",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "cigüeña",
+    "errorPattern": "Diéresis en GÜE para pronunciar la u",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "cigueña",
+      "correctWord": "cigüeña",
+      "tokens": [
+        { "text": "Una" },
+        { "text": "cigueña", "isErrorTarget": true, "correction": "cigüeña" },
+        { "text": "construyó" },
+        { "text": "su" },
+        { "text": "nido" },
+        { "text": "en" },
+        { "text": "lo" },
+        { "text": "alto" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "torre", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! En «cigüeña» suena la «u» entre «g» y «e», por eso lleva diéresis: güe.",
+    "socraticTree": [
+      {
+        "id": "se-06-s1",
+        "question": "Di en voz alta «cigüeña». En la sílaba del medio, ¿pronuncias la «u»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, suena «güe»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, suena «gue» como en «juguete»",
+            "isCorrect": false,
+            "gentleHint": "No decimos «cigueña» (como manguera), sino «ci-GÜE-ña» pronunciando la «u»."
+          }
+        ]
+      },
+      {
+        "id": "se-06-s2",
+        "question": "Para que la «u» suene delante de «e», ¿cómo debemos escribirla?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cigueña (sin puntitos)",
+            "isCorrect": false,
+            "gentleHint": "Sin diéresis, la «u» se quedaría muda."
+          },
+          {
+            "id": "b",
+            "text": "cigüeña (con diéresis en la ü)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En primavera regresó la",
+      "sentenceAfter": "al campanario del pueblo.",
+      "options": ["cigueña", "cigüeña"],
+      "correctOption": "cigüeña"
+    }
+  },
+  {
+    "id": "se-07",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "carretera",
+    "errorPattern": "Doble RR para sonido fuerte entre vocales",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El autobús escolar avanzaba despacio por la",
+      "sentenceAfter": "de la montaña.",
+      "options": ["carretera", "caretera"],
+      "correctOption": "carretera"
+    },
+    "deducedRuleSummary": "¡Exacto! Cuando el sonido fuerte de la erre aparece entre dos vocales, siempre se escribe doble «rr»: carretera.",
+    "socraticTree": [
+      {
+        "id": "se-07-s1",
+        "question": "En «carretera», ¿dónde está situado el sonido fuerte de la erre?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Entre dos vocales («a» y «e»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Al principio de la palabra",
+            "isCorrect": false,
+            "gentleHint": "Mira las letras de al lado: antes hay una «a» y después una «e»."
+          }
+        ]
+      },
+      {
+        "id": "se-07-s2",
+        "question": "Entre dos vocales, una sola «r» suena suave (como en «caro»). ¿Cómo escribimos el sonido fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con una sola «r»: caretera",
+            "isCorrect": false,
+            "gentleHint": "Si pones solo una «r» entre vocales, sonaría suave como en «cara»."
+          },
+          {
+            "id": "b",
+            "text": "Con doble «rr»: carretera",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "caretera",
+      "correctWord": "carretera",
+      "tokens": [
+        { "text": "Los" },
+        { "text": "ciclistas" },
+        { "text": "subieron" },
+        { "text": "por" },
+        { "text": "una" },
+        { "text": "caretera", "isErrorTarget": true, "correction": "carretera" },
+        { "text": "rodeada" },
+        { "text": "de" },
+        { "text": "pinos", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-08",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "alrededor",
+    "errorPattern": "Una sola R con sonido fuerte tras l, n, s",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nos sentamos en círculo",
+      "sentenceAfter": "de la profesora para escuchar el cuento.",
+      "options": ["alrrededor", "alrededor"],
+      "correctOption": "alrededor"
+    },
+    "deducedRuleSummary": "¡Bravo! Aunque suene fuerte, después de las consonantes «l», «n» o «s» (alrededor, Enrique, Israel) y al inicio de palabra se escribe siempre UNA sola «r».",
+    "socraticTree": [
+      {
+        "id": "se-08-s1",
+        "question": "Fíjate en la letra que va justo antes del sonido fuerte de erre en «alrededor». ¿Es una vocal o una consonante?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Es la consonante «l»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una vocal",
+            "isCorrect": false,
+            "gentleHint": "Mira despacio: a - l - r... Justo antes de la erre está la letra «l»."
+          }
+        ]
+      },
+      {
+        "id": "se-08-s2",
+        "question": "Solo usamos «rr» entre dos vocales. Después de «l», «n» o «s», ¿cuántas erres escribimos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos erres: alrrededor",
+            "isCorrect": false,
+            "gentleHint": "La «rr» solo puede ir entre vocales. Tras «l», «n» o «s» basta una sola «r» para sonar fuerte."
+          },
+          {
+            "id": "b",
+            "text": "Una sola «r»: alrededor",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "alrrededor",
+      "correctWord": "alrededor",
+      "tokens": [
+        { "text": "La" },
+        { "text": "Tierra" },
+        { "text": "gira" },
+        { "text": "alrrededor", "isErrorTarget": true, "correction": "alrededor" },
+        { "text": "del" },
+        { "text": "Sol" },
+        { "text": "cada" },
+        { "text": "año", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-09",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "campamento",
+    "errorPattern": "M antes de P (MP)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En junio nuestra clase irá de excursión a un",
+      "sentenceAfter": "en la naturaleza.",
+      "options": ["campamento", "canpamento"],
+      "correctOption": "campamento"
+    },
+    "deducedRuleSummary": "¡Perfecto! Antes de «p» y antes de «b» siempre se escribe «m» (nunca «n»): campamento, campo, tiempo.",
+    "socraticTree": [
+      {
+        "id": "se-09-s1",
+        "question": "Observa la consonante que va justo después de la duda en «ca_pamento». ¿Qué letra es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «p»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «t»",
+            "isCorrect": false,
+            "gentleHint": "Mira el principio de la palabra: ca - ? - p - a..."
+          }
+        ]
+      },
+      {
+        "id": "se-09-s2",
+        "question": "Según la regla de oro de nuestra ortografía, ¿qué letra va SIEMPRE delante de «p» y de «b»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «n» (np / nb)",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en tus labios al decir «p» o «b»: se cierran igual que con la «m»."
+          },
+          {
+            "id": "b",
+            "text": "La «m» (mp / mb): campamento",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "canpamento",
+      "correctWord": "campamento",
+      "tokens": [
+        { "text": "Preparamos" },
+        { "text": "las" },
+        { "text": "linternas" },
+        { "text": "para" },
+        { "text": "el" },
+        { "text": "canpamento", "isErrorTarget": true, "correction": "campamento" },
+        { "text": "de" },
+        { "text": "verano", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "se-10",
+    "moduleId": "sonidos-especiales-mp-mb",
+    "targetWord": "sombrero",
+    "errorPattern": "M antes de B (MB)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "sonbrero",
+      "correctWord": "sombrero",
+      "tokens": [
+        { "text": "El" },
+        { "text": "mago" },
+        { "text": "sacó" },
+        { "text": "un" },
+        { "text": "pañuelo" },
+        { "text": "de" },
+        { "text": "colores" },
+        { "text": "de" },
+        { "text": "su" },
+        { "text": "sonbrero", "isErrorTarget": true, "correction": "sombrero" },
+        { "text": "negro", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! Siempre escribimos «m» antes de «b» y de «p»: sombrero, tambor, bombero.",
+    "socraticTree": [
+      {
+        "id": "se-10-s1",
+        "question": "En la palabra «so_brero», ¿qué letra aparece justo después del sonido nasal?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «b»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «v»",
+            "isCorrect": false,
+            "gentleHint": "Mira bien la palabra: después del sonido nasal viene «br» (con «b»)."
+          }
+        ]
+      },
+      {
+        "id": "se-10-s2",
+        "question": "Delante de la letra «b», ¿debemos escribir «m» o «n»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre «m»: sombrero",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Siempre «n»: sonbrero",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la pareja inseparable: «m» antes de «p» y «b»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Para protegerse del sol en la playa, mi abuelo lleva siempre un",
+      "sentenceAfter": "de paja.",
+      "options": ["sonbrero", "sombrero"],
+      "correctOption": "sombrero"
+    }
+  }
+]
+

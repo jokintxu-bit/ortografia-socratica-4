@@ -1,0 +1,45 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Sustituye o añade los correos del profesorado autorizado
+    function isTeacher() {
+      return isSignedIn() &&
+        request.auth.token.email in [
+          'jokintxu@gmail.com'
+        ];
+    }
+
+    // Opcional: si quieres restringir a un dominio escolar concreto, añade:
+    // && request.auth.token.email.matches('.*@tudominio\\.org$')
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    function canWriteOwnProgress(uid) {
+      return isOwner(uid)
+        && request.resource.data.schemaVersion is int
+        && request.resource.data.studentProfile.id == uid;
+    }
+
+    // Ortografía Socrática 5.º
+    match /students/{uid} {
+      // Cada alumno solo puede leer y guardar SU propio progreso
+      // El profesorado autorizado puede leer todos los alumnos para el Panel Docente
+      allow read: if isOwner(uid) || isTeacher();
+      allow create, update: if canWriteOwnProgress(uid);
+      allow delete: if isTeacher();
+    }
+
+    // Ortografía Socrática 4.º
+    match /students_4p/{uid} {
+      allow read: if isOwner(uid) || isTeacher();
+      allow create, update: if canWriteOwnProgress(uid);
+      allow delete: if isTeacher();
+    }
+  }
+}

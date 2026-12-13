@@ -1,0 +1,625 @@
+[
+  {
+    "id": "st-01",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "mariposa (sílabas)",
+    "errorPattern": "Separación en sílabas por golpes de voz",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al separar por golpes de voz, la palabra «mariposa» se divide en",
+      "sentenceAfter": "en nuestra libreta.",
+      "options": ["ma-ri-po-sa (4 sílabas)", "mari-po-sa (3 sílabas)"],
+      "correctOption": "ma-ri-po-sa (4 sílabas)"
+    },
+    "deducedRuleSummary": "¡Muy bien! Cada golpe de voz forma una sílaba con al menos una vocal: ma - ri - po - sa tiene 4 sílabas.",
+    "socraticTree": [
+      {
+        "id": "st-01-s1",
+        "question": "Pronuncia despacio dando una palmada por golpe de voz. ¿En la parte inicial «ma-ri» cuántas palmadas das?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una sola palmada: «mari»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate: hay dos vocales separadas por una consonante («r»). Prueba a decir MA - RI despacio."
+          },
+          {
+            "id": "b",
+            "text": "Dos palmadas: ma - ri",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "st-01-s2",
+        "question": "Si contamos todos los golpes de voz uno a uno, ¿cuántas sílabas tiene en total?",
+        "options": [
+          {
+            "id": "a",
+            "text": "4 sílabas: cada golpe lleva su propia vocal",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "3 sílabas: las dos primeras van pegadas",
+            "isCorrect": false,
+            "gentleHint": "Vuelve a contar con los dedos: 1 (ma), 2 (ri), 3 (po), 4 (sa)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En clase de Lengua separamos «mariposa» dando palmadas y comprobamos que tiene",
+      "sentenceAfter": "en total.",
+      "options": ["3 sílabas (mari-po-sa)", "4 sílabas (ma-ri-po-sa)"],
+      "correctOption": "4 sílabas (ma-ri-po-sa)"
+    }
+  },
+  {
+    "id": "st-02",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "ventana (trisílaba)",
+    "errorPattern": "Clasificación por número de sílabas",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La palabra «ventana» (ven-ta-na) tiene tres sílabas, así que es una palabra",
+      "sentenceAfter": "según su número de golpes de voz.",
+      "options": ["bisílaba", "trisílaba"],
+      "correctOption": "trisílaba"
+    },
+    "deducedRuleSummary": "¡Exacto! Las palabras de 1 sílaba son monosílabas, de 2 bisílabas, de 3 trisílabas (ven-ta-na) y de 4 o más polisílabas.",
+    "socraticTree": [
+      {
+        "id": "st-02-s1",
+        "question": "Cuenta las sílabas de «ven - ta - na». ¿Cuántos golpes de voz tiene?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Tiene 3 sílabas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Tiene 2 sílabas",
+            "isCorrect": false,
+            "gentleHint": "Dilo despacio: 1 (ven), 2 (ta), 3 (na). ¡Son tres golpes!"
+          }
+        ]
+      },
+      {
+        "id": "st-02-s2",
+        "question": "Piensa en palabras como «triciclo» (3 ruedas) o «triángulo» (3 lados). ¿Cómo se llaman las palabras de 3 sílabas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Bisílabas (de «bi-» = dos)",
+            "isCorrect": false,
+            "gentleHint": "El prefijo «bi-» significa dos (como bicicleta). Para tres usamos «tri-»."
+          },
+          {
+            "id": "b",
+            "text": "Trisílabas (de «tri-» = tres)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Como «ventana» se divide en ven-ta-na, la colocamos en el grupo de las palabras",
+      "sentenceAfter": "en el mural del aula.",
+      "options": ["trisílabas", "monosílabas"],
+      "correctOption": "trisílabas"
+    }
+  },
+  {
+    "id": "st-03",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "pelota (tónica)",
+    "errorPattern": "Identificar sílaba tónica (penúltima)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «pelota» (pe-lo-ta), la sílaba tónica que pronunciamos con más fuerza es",
+      "sentenceAfter": "al decirla en voz alta.",
+      "options": ["«lo» (pe-LO-ta)", "«ta» (pe-lo-TA)"],
+      "correctOption": "«lo» (pe-LO-ta)"
+    },
+    "deducedRuleSummary": "¡Genial! La sílaba tónica es la que suena más fuerte dentro de una palabra; en «pelota» es «lo» (pe-LO-ta) y las otras son átonas.",
+    "socraticTree": [
+      {
+        "id": "st-03-s1",
+        "question": "Prueba a decir en voz alta: «Pásame la pe-lo-TÁ». ¿Suena natural o suena raro?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Suena raro: no cargamos la voz en «ta»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Suena completamente normal",
+            "isCorrect": false,
+            "gentleHint": "Dilo como en el patio: «¡Chuta la pe-LO-ta!». Fíjate dónde sube la fuerza."
+          }
+        ]
+      },
+      {
+        "id": "st-03-s2",
+        "question": "Ahora di «pe-LO-ta». ¿Cuál es la sílaba tónica que suena más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«pe» (PE-lo-ta)",
+            "isCorrect": false,
+            "gentleHint": "Prueba a exagerar el centro de la palabra: pe-LOOO-ta."
+          },
+          {
+            "id": "b",
+            "text": "«lo» (pe-LO-ta)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Cuando gritamos «¡Cuidado con la pelota!», la sílaba que suena con más fuerza es",
+      "sentenceAfter": "dentro de la palabra.",
+      "options": ["«pe» (PE-lo-ta)", "«lo» (pe-LO-ta)"],
+      "correctOption": "«lo» (pe-LO-ta)"
+    }
+  },
+  {
+    "id": "st-04",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "caracol (tónica)",
+    "errorPattern": "Identificar sílaba tónica (última)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «caracol» (ca-ra-col), la sílaba tónica está al final y es",
+      "sentenceAfter": "al pronunciarla con naturalidad.",
+      "options": ["«ra» (ca-RA-col)", "«col» (ca-ra-COL)"],
+      "correctOption": "«col» (ca-ra-COL)"
+    },
+    "deducedRuleSummary": "¡Estupendo! En «caracol» la fuerza de la voz recae en la última sílaba: ca-ra-COL.",
+    "socraticTree": [
+      {
+        "id": "st-04-s1",
+        "question": "Di despacio «He visto un ca-ra-COL en el jardín». ¿Dónde notas el golpe de voz más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Al final, en «col»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Al principio, en «ca»",
+            "isCorrect": false,
+            "gentleHint": "Prueba a decir «CÁ-ra-col»: suena muy raro, ¿verdad? La fuerza está al final."
+          }
+        ]
+      },
+      {
+        "id": "st-04-s2",
+        "question": "Entonces, ¿cuál es la sílaba tónica de «caracol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«ra» (ca-RA-col)",
+            "isCorrect": false,
+            "gentleHint": "Compara «ca-RA-col» con «ca-ra-COL». La forma correcta carga la voz en la última sílaba."
+          },
+          {
+            "id": "b",
+            "text": "«col» (ca-ra-COL)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la palabra «caracol», debemos rodear la sílaba tónica",
+      "sentenceAfter": "porque es la que suena más fuerte.",
+      "options": ["«col» (ca-ra-COL)", "«ca» (CA-ra-col)"],
+      "correctOption": "«col» (ca-ra-COL)"
+    }
+  },
+  {
+    "id": "st-05",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "pájaro (tónica)",
+    "errorPattern": "Identificar sílaba tónica con tilde",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En «pájaro» (pá-ja-ro), la sílaba tónica es",
+      "sentenceAfter": "y además lleva una pista muy clara: la tilde.",
+      "options": ["«pá» (PÁ-ja-ro)", "«ja» (pa-JA-ro)"],
+      "correctOption": "«pá» (PÁ-ja-ro)"
+    },
+    "deducedRuleSummary": "¡Fantástico! Cuando una palabra lleva tilde (acento gráfico), esa tilde siempre señala exactamente su sílaba tónica: PÁ-ja-ro.",
+    "socraticTree": [
+      {
+        "id": "st-05-s1",
+        "question": "Observa la palabra escrita «pájaro». ¿Qué sílaba lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La primera sílaba: «pá»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La sílaba del medio: «ja»",
+            "isCorrect": false,
+            "gentleHint": "Mira encima de la primera «a»: ahí está la rayita inclinada (´)."
+          }
+        ]
+      },
+      {
+        "id": "st-05-s2",
+        "question": "Si una palabra lleva tilde, ¿qué nos indica siempre esa tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Que esa sílaba es átona (suena floja)",
+            "isCorrect": false,
+            "gentleHint": "Al revés: la tilde solo se pone en la sílaba más fuerte de la palabra."
+          },
+          {
+            "id": "b",
+            "text": "Que esa sílaba («pá») es la sílaba tónica",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al leer «Un pájaro cantaba en el árbol», la sílaba tónica de «pájaro» es",
+      "sentenceAfter": "porque ahí recae la fuerza y lleva tilde.",
+      "options": ["«ro» (pa-ja-RO)", "«pá» (PÁ-ja-ro)"],
+      "correctOption": "«pá» (PÁ-ja-ro)"
+    }
+  },
+  {
+    "id": "st-06",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "camiseta (guion)",
+    "errorPattern": "Guion al final de línea: cortar por sílabas enteras",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Si no te cabe entera la palabra «camiseta» al final del renglón, puedes partirla correctamente así:",
+      "sentenceAfter": "para seguir en la línea siguiente.",
+      "options": ["cam-iseta", "cami-seta"],
+      "correctOption": "cami-seta"
+    },
+    "deducedRuleSummary": "¡Exacto! El guion al final de línea siempre separa sílabas completas (ca-mi-se-ta → cami-seta), nunca parte una sílaba por la mitad.",
+    "socraticTree": [
+      {
+        "id": "st-06-s1",
+        "question": "Primero, ¿cómo se divide en sílabas la palabra «camiseta»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ca - mi - se - ta",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "cam - i - se - ta",
+            "isCorrect": false,
+            "gentleHint": "Escucha las palmadas al decirla despacio: CA - MI - SE - TA. La «m» va con la «i»."
+          }
+        ]
+      },
+      {
+        "id": "st-06-s2",
+        "question": "Al usar guion al final de línea, solo podemos cortar entre sílabas enteras. ¿Cuál respeta la sílaba «mi» completa?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cam-iseta",
+            "isCorrect": false,
+            "gentleHint": "Si cortas «cam-iseta», partes por la mitad la sílaba «mi»."
+          },
+          {
+            "id": "b",
+            "text": "cami-seta",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En tu redacción sobre el partido, si llegas al margen escribiendo «camiseta», la división válida con guion es",
+      "sentenceAfter": "respetando sus sílabas.",
+      "options": ["cami-seta", "camis-eta"],
+      "correctOption": "cami-seta"
+    }
+  },
+  {
+    "id": "st-07",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "amigo (guion sin vocal sola)",
+    "errorPattern": "Guion al final de línea: no dejar vocal aislada",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Para partir «amigo» (a-mi-go) al final de un renglón, debemos escribir",
+      "sentenceAfter": "porque nunca se deja una vocal sola al principio o al final de línea.",
+      "options": ["ami-go", "a-migo"],
+      "correctOption": "ami-go"
+    },
+    "deducedRuleSummary": "¡Muy bien! Aunque «a» sea una sílaba de «a-mi-go», con el guion de final de línea nunca dejamos una vocal sola al principio ni al final del renglón: ami-go.",
+    "socraticTree": [
+      {
+        "id": "st-07-s1",
+        "question": "Las sílabas de «amigo» son a - mi - go. ¿Qué ocurriría si pusiéramos el guion así: «a- / migo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Quedaría la vocal «a» sola al final del renglón",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No pasaría nada porque es una sílaba",
+            "isCorrect": false,
+            "gentleHint": "Hay una norma especial del guion de final de línea sobre las vocales sueltas: ¡no les gusta quedarse solas!"
+          }
+        ]
+      },
+      {
+        "id": "st-07-s2",
+        "question": "Como no se puede dejar una vocal aislada, ¿por dónde sí podemos partir «amigo» con guion?",
+        "options": [
+          {
+            "id": "a",
+            "text": "a-migo",
+            "isCorrect": false,
+            "gentleHint": "Ahí sigue quedando la «a» sola. Prueba a cortar antes de la última sílaba."
+          },
+          {
+            "id": "b",
+            "text": "ami-go",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "a-migo",
+      "correctWord": "ami-go",
+      "tokens": [
+        { "text": "Al" },
+        { "text": "final" },
+        { "text": "del" },
+        { "text": "renglón" },
+        { "text": "partió" },
+        { "text": "mal" },
+        { "text": "a-migo", "isErrorTarget": true, "correction": "ami-go" },
+        { "text": "dejando" },
+        { "text": "una" },
+        { "text": "vocal" },
+        { "text": "sola", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "st-08",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "carro (dígrafo rr)",
+    "errorPattern": "Guion al final de línea: no separar dígrafos (rr, ll, ch)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Si necesitamos dividir «carro» al final de una línea, debemos hacerlo así:",
+      "sentenceAfter": "porque las dos erres (rr) forman un solo sonido y nunca se separan.",
+      "options": ["car-ro", "ca-rro"],
+      "correctOption": "ca-rro"
+    },
+    "deducedRuleSummary": "¡Genial! Los dígrafos «ch», «ll» y «rr» representan un único sonido y jamás se parten con guion: ca-rro, mo-chila, ca-lle.",
+    "socraticTree": [
+      {
+        "id": "st-08-s1",
+        "question": "Las dos letras juntas «rr» en «carro», ¿representan dos sonidos distintos o un solo sonido fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Un solo sonido fuerte (es un dígrafo, como «ll» y «ch»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Dos sonidos diferentes que se pueden separar",
+            "isCorrect": false,
+            "gentleHint": "Escucha al decir «ca-rro»: la «rr» es un único sonido fuerte que empieza la segunda sílaba."
+          }
+        ]
+      },
+      {
+        "id": "st-08-s2",
+        "question": "Si «rr» nunca se puede separar con guion, ¿cuál es la partición correcta de «carro»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ca-rro",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "car-ro",
+            "isCorrect": false,
+            "gentleHint": "En «car-ro» has roto el dígrafo «rr» por la mitad. ¡Deben viajar juntas!"
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "car-ro",
+      "correctWord": "ca-rro",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "margen" },
+        { "text": "derecho" },
+        { "text": "escribió" },
+        { "text": "car-ro", "isErrorTarget": true, "correction": "ca-rro" },
+        { "text": "separando" },
+        { "text": "las" },
+        { "text": "dos" },
+        { "text": "erres", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "st-09",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "pueblo (vocales juntas)",
+    "errorPattern": "Guion al final de línea: no separar vocales en contacto",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Al llegar al borde de la hoja escribiendo «pueblo», la partición correcta con guion es",
+      "sentenceAfter": "sin separar las vocales «ue».",
+      "options": ["pue-blo", "pu-eblo"],
+      "correctOption": "pue-blo"
+    },
+    "deducedRuleSummary": "¡Perfecto! Cuando dos vocales aparecen seguidas (como «ue» en «pueblo»), no las separamos al final de línea con guion: pue-blo.",
+    "socraticTree": [
+      {
+        "id": "st-09-s1",
+        "question": "Fíjate en las vocales «ue» de «pueblo». Al pronunciar «pue-blo», ¿van juntas en la misma sílaba?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, «pue» suena en un solo golpe de voz",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, decimos «pu - e - blo» en tres golpes",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo en voz alta con palmadas: PUE - BLO. ¡Solo son dos golpes!"
+          }
+        ]
+      },
+      {
+        "id": "st-09-s2",
+        "question": "Además, al final de línea nunca se separan vocales seguidas. ¿Cómo partimos «pueblo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "pu-eblo",
+            "isCorrect": false,
+            "gentleHint": "Si escribes «pu-eblo», separas la «u» y la «e» y rompes la primera sílaba."
+          },
+          {
+            "id": "b",
+            "text": "pue-blo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Si en una postal de verano partes la palabra «pueblo» al final del renglón, debes escribir",
+      "sentenceAfter": "para mantener juntas las vocales.",
+      "options": ["pu-eblo", "pue-blo"],
+      "correctOption": "pue-blo"
+    }
+  },
+  {
+    "id": "st-10",
+    "moduleId": "silaba-tonica-guion",
+    "targetWord": "mochila (dígrafo ch)",
+    "errorPattern": "Guion al final de línea: no separar el dígrafo ch",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "moc-hila",
+      "correctWord": "mo-chila",
+      "tokens": [
+        { "text": "Al" },
+        { "text": "terminar" },
+        { "text": "la" },
+        { "text": "línea" },
+        { "text": "puso" },
+        { "text": "moc-hila", "isErrorTarget": true, "correction": "mo-chila" },
+        { "text": "en" },
+        { "text": "su" },
+        { "text": "cuaderno" },
+        { "text": "de" },
+        { "text": "clase", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Enhorabuena! El dígrafo «ch» nunca se separa al final de línea porque representa un solo sonido: mo-chila o mochi-la.",
+    "socraticTree": [
+      {
+        "id": "st-10-s1",
+        "question": "Mira cómo está partida la palabra «moc-hila». ¿Qué pareja de letras se ha partido por la mitad?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El dígrafo «ch» (c y h)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Las letras «m» y «o»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate justo donde está el guion: dejó la «c» arriba y la «h» abajo."
+          }
+        ]
+      },
+      {
+        "id": "st-10-s2",
+        "question": "¿Se pueden separar las letras «c» y «h» cuando forman el sonido «ch»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, como cualquier pareja de consonantes",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: «ch», «ll» y «rr» son inseparables porque forman un único sonido."
+          },
+          {
+            "id": "b",
+            "text": "No, deben ir siempre juntas en la misma sílaba: mo-chila",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Para partir «mochila» al final de un renglón sin romper ningún dígrafo, escribimos",
+      "sentenceAfter": "antes de saltar de línea.",
+      "options": ["mo-chila", "moc-hila"],
+      "correctOption": "mo-chila"
+    }
+  }
+]
+
