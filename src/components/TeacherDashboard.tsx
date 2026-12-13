@@ -82,7 +82,7 @@ export function TeacherDashboard() {
   // Cloud Gate 1: Firebase is active, waiting for auth check
   if (firebaseConfigured && authLoading) {
     return (
-      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#EAF6FF]/70 via-[#FFFDF7] to-[#FFFDF7] px-4 py-16">
+      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#E6F9F2]/80 via-[#F8FDFB] to-[#F8FDFB] px-4 py-16">
         <div className="rounded-3xl border-2 border-sky-200 bg-white px-8 py-6 text-center shadow-xs">
           <p className="text-base font-extrabold text-slate-700">
             Verificando sesión docente...
@@ -95,7 +95,7 @@ export function TeacherDashboard() {
   // Cloud Gate 2: Firebase is active, user not signed in
   if (firebaseConfigured && !user) {
     return (
-      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#EAF6FF]/70 via-[#FFFDF7] to-[#FFFDF7] px-4 py-12">
+      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#E6F9F2]/80 via-[#F8FDFB] to-[#F8FDFB] px-4 py-12">
         <div className="w-full max-w-lg rounded-[2rem] border-2 border-b-4 border-sky-200 bg-white p-8 text-center shadow-sm">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-3xl bg-sky-100 text-sky-700">
             <Lock className="h-8 w-8" />
@@ -139,7 +139,7 @@ export function TeacherDashboard() {
   // Cloud Gate 3: Signed in as a student (not teacher)
   if (firebaseConfigured && user && !isTeacher) {
     return (
-      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#EAF6FF]/70 via-[#FFFDF7] to-[#FFFDF7] px-4 py-12">
+      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#E6F9F2]/80 via-[#F8FDFB] to-[#F8FDFB] px-4 py-12">
         <div className="w-full max-w-lg rounded-[2rem] border-2 border-b-4 border-amber-200 bg-white p-8 text-center shadow-sm">
           <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-3xl bg-amber-100 text-amber-700">
             <ShieldCheck className="h-8 w-8" />
@@ -212,7 +212,7 @@ export function TeacherDashboard() {
   };
 
   return (
-    <main className="flex-1 bg-gradient-to-b from-[#EAF6FF]/70 via-[#FFFDF7] to-[#FFFDF7] px-4 py-8 sm:px-6">
+    <main className="flex-1 bg-gradient-to-b from-[#E6F9F2]/80 via-[#F8FDFB] to-[#F8FDFB] px-4 py-8 sm:px-6">
       <div className="mx-auto w-full max-w-5xl">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-start gap-4">
@@ -227,7 +227,7 @@ export function TeacherDashboard() {
             </div>
             <div>
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-indigo-100 px-3 py-0.5 text-xs font-extrabold uppercase tracking-wide text-indigo-800">
+              <span className="rounded-full bg-teal-100 px-3 py-0.5 text-xs font-extrabold uppercase tracking-wide text-teal-800">
                 Panel Docente · 4.º Primaria
               </span>
               {isCloudTeacherMode ? (
@@ -369,7 +369,7 @@ export function TeacherDashboard() {
 
         {/* Cloud Student Roster Table */}
         {isCloudTeacherMode && (
-          <section className="mb-8 overflow-hidden rounded-3xl border-2 border-sky-200/80 bg-white shadow-xs">
+          <section className="mb-8 overflow-hidden rounded-3xl border-2 border-teal-200/80 bg-white shadow-xs">
             <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 px-6 py-4">
               <div>
                 <h2 className="text-lg font-extrabold text-slate-900">

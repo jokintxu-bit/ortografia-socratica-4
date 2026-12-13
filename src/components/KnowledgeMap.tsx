@@ -161,8 +161,8 @@ export function KnowledgeMap() {
 
   return (
     <main className="flex flex-1 flex-col">
-      {/* Band 1: Sunny Playful Hero Section */}
-      <section className="relative bg-gradient-to-b from-[#FFF4D2] via-[#FFF9E8] to-[#EAF6FF] pt-8 sm:pt-10">
+      {/* Band 1: Fresh Mint-Teal & Warm Peach Hero Section (4.º Identity) */}
+      <section className="relative bg-gradient-to-b from-[#DDF7EE] via-[#EEFCF7] to-[#FFF2E6] pt-8 sm:pt-10">
         <div className="mx-auto max-w-5xl px-4 pb-6 sm:px-6 sm:pb-8">
           <div className="grid items-center gap-8 md:grid-cols-[1.25fr_0.95fr]">
             <div>
@@ -177,15 +177,15 @@ export function KnowledgeMap() {
                     className="h-12 w-auto object-contain sm:h-14"
                   />
                 </div>
-                <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-amber-300 bg-white px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-amber-800 shadow-2xs">
-                  <Sparkles className="h-3.5 w-3.5 text-amber-500" />
-                  4.º de Primaria · LOMLOE
+                <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-teal-300 bg-white px-4 py-1.5 text-xs font-extrabold uppercase tracking-wide text-teal-800 shadow-2xs">
+                  <Sparkles className="h-3.5 w-3.5 text-teal-500" />
+                  4.º de Primaria · 2.º Ciclo LOMLOE
                 </span>
               </div>
 
               <h1 className="font-display mt-4 text-3xl font-extrabold leading-tight text-slate-900 sm:text-4xl lg:text-[2.65rem]">
                 ¡Descubre las reglas de ortografía{" "}
-                <span className="text-sky-600">pensando paso a paso</span>!
+                <span className="text-teal-600">pensando paso a paso</span>!
               </h1>
 
               <p className="mt-3 max-w-xl text-base font-semibold leading-relaxed text-slate-700 sm:text-lg">
@@ -227,9 +227,9 @@ export function KnowledgeMap() {
               </div>
 
               {firebaseConfigured && !user && (
-                <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 border-sky-300 bg-white/95 px-4 py-3 shadow-xs">
+                <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 border-teal-300 bg-white/95 px-4 py-3 shadow-xs">
                   <div className="flex items-center gap-2.5 text-xs font-bold text-slate-700 sm:text-sm">
-                    <Cloud className="h-5 w-5 shrink-0 text-sky-600" />
+                    <Cloud className="h-5 w-5 shrink-0 text-teal-600" />
                     <span>
                       Inicia sesión con Google para guardar tus medallas y que
                       tu profe vea tu progreso.
@@ -238,7 +238,7 @@ export function KnowledgeMap() {
                   <button
                     type="button"
                     onClick={() => void signInWithGoogle()}
-                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-b-4 border-sky-700 bg-sky-500 px-4 py-2 text-xs font-extrabold text-white transition-all hover:bg-sky-400 active:translate-y-0.5 active:border-b-0"
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-b-4 border-teal-700 bg-teal-500 px-4 py-2 text-xs font-extrabold text-white transition-all hover:bg-teal-400 active:translate-y-0.5 active:border-b-0"
                   >
                     <LogIn className="h-3.5 w-3.5" />
                     <span>Entrar con Google</span>
@@ -292,10 +292,13 @@ export function KnowledgeMap() {
             </div>
 
             <div className="flex justify-center md:justify-end">
-              <div className="overflow-hidden rounded-[2rem] border-4 border-white bg-[#FFF8E7] shadow-md">
+              <div className="relative overflow-hidden rounded-[2rem] border-4 border-white bg-[#EEFBF6] shadow-md">
+                <span className="absolute top-3 right-3 z-10 rounded-full border-2 border-white bg-teal-600 px-3 py-1 text-xs font-extrabold text-white shadow-sm">
+                  4.º Primaria
+                </span>
                 <Image
-                  src={assetPath("/images/hero-ortografia.jpg")}
-                  alt="Ilustración de cuaderno abierto, lupa, brújula y vocales acentuadas"
+                  src={assetPath("/images/hero-ortografia-4.jpg")}
+                  alt="Ilustración de cuaderno abierto, lupa y signos de ortografía de 4.º de Primaria"
                   width={1152}
                   height={864}
                   priority
@@ -306,15 +309,15 @@ export function KnowledgeMap() {
           </div>
         </div>
 
-        <WaveDivider fillClassName="fill-[#fffdf7]" />
+        <WaveDivider fillClassName="fill-[#f8fdfb]" />
       </section>
 
       {/* Band 2: Active Playable Modules */}
-      <section className="bg-[#fffdf7] py-8 sm:py-10">
+      <section className="bg-[#f8fdfb] py-8 sm:py-10">
         <div className="mx-auto max-w-5xl px-4 sm:px-6">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-2">
             <div>
-              <span className="inline-block rounded-full bg-emerald-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-emerald-800">
+              <span className="inline-block rounded-full bg-teal-100 px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-teal-800">
                 ¡A jugar y deducir!
               </span>
               <h2 className="font-display mt-2 text-2xl font-extrabold text-slate-900 sm:text-3xl">
@@ -440,14 +443,14 @@ export function KnowledgeMap() {
         </div>
       </section>
 
-      {/* Band 3: Soft Mint Catalog Band with Wavy Borders */}
-      <section className="flex-1 bg-[#EAF8F2]">
-        <WaveDivider fillClassName="fill-[#fffdf7]" flip />
+      {/* Band 3: Soft Warm Peach Catalog Band with Wavy Borders */}
+      <section className="flex-1 bg-[#FFF3E8]">
+        <WaveDivider fillClassName="fill-[#f8fdfb]" flip />
 
         <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 sm:py-10">
           <div className="mb-6">
-            <span className="inline-block rounded-full bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-teal-800 shadow-2xs">
-              Currículo completo
+            <span className="inline-block rounded-full bg-white px-3 py-1 text-xs font-extrabold uppercase tracking-wide text-orange-800 shadow-2xs">
+              Currículo completo · 4.º
             </span>
             <h2 className="font-display mt-2 text-2xl font-extrabold text-slate-900">
               Próximos saberes · Segundo Ciclo LOMLOE

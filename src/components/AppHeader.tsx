@@ -39,9 +39,9 @@ export function AppHeader() {
   const isTeacherView = pathname === "/docente";
 
   return (
-    <header className="sticky top-0 z-30 border-b-2 border-amber-200/70 bg-white/95 backdrop-blur-md">
-      {/* Playful rainbow ribbon */}
-      <div className="h-1.5 w-full bg-gradient-to-r from-amber-400 via-emerald-400 via-sky-400 to-rose-400" />
+    <header className="sticky top-0 z-30 border-b-2 border-teal-200/70 bg-white/95 backdrop-blur-md">
+      {/* Playful 4.º teal-emerald-coral ribbon */}
+      <div className="h-1.5 w-full bg-gradient-to-r from-teal-500 via-emerald-400 via-cyan-400 to-orange-400" />
 
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6">
         <div className="flex items-center gap-3">
@@ -55,15 +55,15 @@ export function AppHeader() {
               width={1024}
               height={1024}
               priority
-              className="h-11 w-11 shrink-0 rounded-full border-2 border-amber-300 object-cover shadow-2xs transition-transform group-hover:scale-105 group-hover:-rotate-3"
+              className="h-11 w-11 shrink-0 rounded-full border-2 border-teal-300 object-cover shadow-2xs transition-transform group-hover:scale-105 group-hover:-rotate-3"
             />
             <div>
               <div className="flex items-center gap-2">
                 <span className="font-display text-lg font-extrabold text-slate-900 sm:text-xl">
                   Ortografía Socrática 4.º
                 </span>
-                <span className="hidden rounded-full bg-amber-100 px-2.5 py-0.5 text-xs font-extrabold text-amber-800 sm:inline-flex">
-                  LOMLOE
+                <span className="hidden rounded-full bg-teal-100 px-2.5 py-0.5 text-xs font-extrabold text-teal-800 sm:inline-flex">
+                  4.º · 2.º Ciclo
                 </span>
               </div>
               <p className="text-[11px] font-bold text-slate-500 sm:text-xs">
@@ -135,7 +135,7 @@ export function AppHeader() {
               <button
                 type="button"
                 onClick={() => void signInWithGoogle()}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-2 border-sky-300 bg-sky-500 px-3.5 py-1.5 text-xs font-extrabold text-white transition-colors hover:bg-sky-400 sm:text-sm"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-2 border-teal-300 bg-teal-500 px-3.5 py-1.5 text-xs font-extrabold text-white transition-colors hover:bg-teal-400 sm:text-sm"
               >
                 <LogIn className="h-3.5 w-3.5" />
                 <span>Entrar</span>
@@ -146,8 +146,8 @@ export function AppHeader() {
             href={isTeacherView ? "/" : "/docente"}
             className={`inline-flex items-center gap-1.5 rounded-full border-2 px-3.5 py-1.5 text-xs font-extrabold transition-all sm:text-sm ${
               isTeacherView
-                ? "border-sky-300 bg-sky-100 text-sky-900 hover:bg-sky-200"
-                : "border-slate-200 bg-white text-slate-700 hover:border-sky-300 hover:bg-sky-50 hover:text-sky-900"
+                ? "border-teal-300 bg-teal-100 text-teal-900 hover:bg-teal-200"
+                : "border-slate-200 bg-white text-slate-700 hover:border-teal-300 hover:bg-teal-50 hover:text-teal-900"
             }`}
           >
             <GraduationCap className="h-4 w-4" />
@@ -157,7 +157,7 @@ export function AppHeader() {
       </div>
 
       {/* Subtle safety/compliance strip */}
-      <div className="border-t border-amber-100/80 bg-[#fff9e6] px-4 py-1 text-center text-[11px] font-bold text-slate-600">
+      <div className="border-t border-teal-100/80 bg-[#ecfaf5] px-4 py-1 text-center text-[11px] font-bold text-slate-600">
         <span className="inline-flex items-center gap-1">
           <ShieldCheck className="h-3.5 w-3.5 text-emerald-600" />
           {firebaseConfigured && user

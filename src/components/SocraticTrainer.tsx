@@ -95,7 +95,7 @@ export function SocraticTrainer({ moduleId }: { moduleId: SaberId }) {
 
   if (!catalogItem || catalogItem.status !== "active") {
     return (
-      <main className="flex flex-1 flex-col items-center justify-center bg-gradient-to-b from-[#EAF6FF] to-[#FFFDF7] px-4 py-12 text-center">
+      <main className="flex flex-1 flex-col items-center justify-center bg-gradient-to-b from-[#E6F9F2] to-[#F8FDFB] px-4 py-12 text-center">
         <div className="rounded-[2rem] border-2 border-b-4 border-sky-200 bg-white p-8 shadow-sm">
           <h1 className="font-display text-2xl font-extrabold text-slate-900">
             Módulo no disponible todavía
@@ -117,7 +117,7 @@ export function SocraticTrainer({ moduleId }: { moduleId: SaberId }) {
 
   if (!hydrated) {
     return (
-      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#EAF6FF] to-[#FFFDF7] px-4 py-16">
+      <main className="flex flex-1 items-center justify-center bg-gradient-to-b from-[#E6F9F2] to-[#F8FDFB] px-4 py-16">
         <div className="rounded-3xl border-2 border-amber-200 bg-white px-8 py-6 text-center shadow-xs">
           <p className="text-base font-extrabold text-slate-700">
             Preparando tus retos de {catalogItem.title}...
@@ -197,7 +197,7 @@ function ActiveTrainerSession({
     const completedTotal = modProgress?.completedChallengeIds.length ?? 0;
 
     return (
-      <main className="flex-1 bg-gradient-to-b from-[#EAF6FF] via-[#FFFDF7] to-[#EAF8F2] px-4 py-8 sm:px-6">
+      <main className="flex-1 bg-gradient-to-b from-[#E6F9F2] via-[#F8FDFB] to-[#FFF5EB] px-4 py-8 sm:px-6">
         <div className="mx-auto max-w-3xl">
           <div className="animate-gentle-pop rounded-[2rem] border-2 border-b-4 border-emerald-300 bg-white p-6 shadow-sm sm:p-10">
             <div className="flex flex-col items-center text-center">
@@ -426,22 +426,22 @@ function ActiveTrainerSession({
   };
 
   return (
-    <main className="flex-1 bg-gradient-to-b from-[#EAF6FF] via-[#FFFDF7] to-[#FEF9EC] px-4 py-6 sm:px-6 sm:py-8">
+    <main className="flex-1 bg-gradient-to-b from-[#E6F9F2] via-[#F8FDFB] to-[#FFF5EB] px-4 py-6 sm:px-6 sm:py-8">
       <div className="mx-auto max-w-3xl">
         {/* Top navigation & session progress */}
         <div className="mb-6">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <Link
               href="/"
-              className="inline-flex items-center gap-1.5 rounded-full border-2 border-sky-200 bg-white px-4 py-2 text-sm font-extrabold text-sky-900 shadow-2xs transition-colors hover:bg-sky-50"
+              className="inline-flex items-center gap-1.5 rounded-full border-2 border-teal-200 bg-white px-4 py-2 text-sm font-extrabold text-teal-900 shadow-2xs transition-colors hover:bg-teal-50"
             >
               <ArrowLeft className="h-4 w-4" />
               <span>Mapa de Saberes</span>
             </Link>
 
             <div className="text-right">
-              <span className="inline-block rounded-full bg-amber-100 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wide text-amber-800">
-                Módulo {catalogItem.order}
+              <span className="inline-block rounded-full bg-teal-100 px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wide text-teal-800">
+                4.º · Módulo {catalogItem.order}
               </span>
               <h1 className="font-display mt-0.5 text-lg font-extrabold text-slate-900 sm:text-xl">
                 {catalogItem.title}
@@ -449,7 +449,7 @@ function ActiveTrainerSession({
             </div>
           </div>
 
-          <div className="mt-4 rounded-3xl border-2 border-sky-200/80 bg-white p-4 shadow-xs">
+          <div className="mt-4 rounded-3xl border-2 border-teal-200/80 bg-white p-4 shadow-xs">
             <div className="mb-2 flex items-center justify-between gap-2 text-xs font-extrabold text-slate-700">
               <span>
                 Reto {currentIndex + 1} de {queue.length}
@@ -460,14 +460,14 @@ function ActiveTrainerSession({
                   Refuerzo adaptativo · Frase nueva
                 </span>
               ) : (
-                <span className="text-sky-700">
+                <span className="text-teal-700">
                   {progressPercent}% de la sesión
                 </span>
               )}
             </div>
             <div className="h-3.5 w-full overflow-hidden rounded-full bg-slate-100">
               <div
-                className="h-full rounded-full bg-gradient-to-r from-amber-400 via-emerald-400 to-sky-500 transition-all duration-300"
+                className="h-full rounded-full bg-gradient-to-r from-teal-400 via-emerald-400 to-orange-400 transition-all duration-300"
                 style={{ width: `${progressPercent}%` }}
               />
             </div>
@@ -481,12 +481,12 @@ function ActiveTrainerSession({
               ? "border-amber-300"
               : phase === "direct_success" || phase === "socratic_resolved"
                 ? "border-emerald-300"
-                : "border-sky-200"
+                : "border-teal-200"
           }`}
         >
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-100 px-3.5 py-1 text-xs font-extrabold text-sky-900">
-              <HelpCircle className="h-3.5 w-3.5 text-sky-600" />
+            <span className="inline-flex items-center gap-1.5 rounded-full bg-teal-100 px-3.5 py-1 text-xs font-extrabold text-teal-900">
+              <HelpCircle className="h-3.5 w-3.5 text-teal-600" />
               {activePrompt.type === "choice-gap"
                 ? "Elige la respuesta correcta"
                 : "Haz clic sobre la palabra mal escrita"}

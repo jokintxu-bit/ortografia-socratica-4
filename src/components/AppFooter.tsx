@@ -4,7 +4,7 @@ import { assetPath } from "@/lib/assets";
 
 export function AppFooter() {
   return (
-    <footer className="mt-auto border-t-2 border-amber-100 bg-white">
+    <footer className="mt-auto border-t-2 border-teal-100 bg-white">
       <div className="mx-auto flex max-w-5xl flex-col gap-5 px-4 py-7 sm:px-6 md:flex-row md:items-center md:justify-between">
         {/* Institutional Identity: American School of Bilbao + Authorship */}
         <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center">
@@ -20,7 +20,7 @@ export function AppFooter() {
 
           <div className="space-y-1 text-xs leading-relaxed text-slate-600">
             <p className="flex items-center gap-1.5 text-sm font-extrabold text-slate-900">
-              <UserCheck className="h-4 w-4 shrink-0 text-sky-600" />
+              <UserCheck className="h-4 w-4 shrink-0 text-teal-600" />
               <span>
                 Autoría y dirección pedagógica: Jokin Bitorika · American School
                 of Bilbao
@@ -34,9 +34,9 @@ export function AppFooter() {
         </div>
 
         {/* AI Assistance Transparency & Student Safety Distinction */}
-        <div className="max-w-md rounded-3xl border-2 border-amber-200/80 bg-[#FFF9E8] px-4 py-3.5 text-[11px] leading-relaxed text-slate-700">
+        <div className="max-w-md rounded-3xl border-2 border-teal-200/80 bg-[#F0FBF7] px-4 py-3.5 text-[11px] leading-relaxed text-slate-700">
           <p className="flex items-center gap-1.5 font-extrabold text-slate-900">
-            <Cpu className="h-3.5 w-3.5 shrink-0 text-amber-600" />
+            <Cpu className="h-3.5 w-3.5 shrink-0 text-teal-600" />
             <span>Transparencia sobre el uso de Inteligencia Artificial</span>
           </p>
           <p className="mt-1 font-semibold">

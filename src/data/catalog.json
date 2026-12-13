@@ -7,7 +7,7 @@
     "curriculumRef": "LOMLOE · 2.º Ciclo · Sílaba, sílaba tónica y guion",
     "status": "active",
     "icon": "Compass",
-    "accentColor": "amber",
+    "accentColor": "emerald",
     "description": "Aprende a contar golpes de voz, descubrir la sílaba tónica y dividir palabras con guion al final del renglón sin romper vocales ni dejar letras solas.",
     "badgeName": "Brújula de las Sílabas",
     "totalChallenges": 10
@@ -20,7 +20,7 @@
     "curriculumRef": "LOMLOE · 2.º Ciclo · Correspondencias fonema-grafía",
     "status": "active",
     "icon": "Sparkles",
-    "accentColor": "sky",
+    "accentColor": "violet",
     "description": "Domina cuándo escribir ca/que/qui, za/ce/ci, ga/gue/gui/güe/güi, r/rr y por qué siempre escribimos m antes de p y b.",
     "badgeName": "Oído de Lince",
     "totalChallenges": 10
@@ -33,7 +33,7 @@
     "curriculumRef": "LOMLOE · 2.º Ciclo · Normas ortográficas de B/V y H",
     "status": "active",
     "icon": "SpellCheck",
-    "accentColor": "emerald",
+    "accentColor": "amber",
     "description": "Deduce por qué los pasados en -aba, los grupos br/bl y las palabras que empiezan por hie- o hue- siguen normas muy fáciles de recordar.",
     "badgeName": "Detective de Letras",
     "totalChallenges": 10
