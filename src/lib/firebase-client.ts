@@ -14,11 +14,12 @@ const firebaseConfig = {
 const TEACHER_EMAILS_RAW =
   process.env.NEXT_PUBLIC_TEACHER_EMAILS ?? "jokintxu@gmail.com";
 
-const ALLOWED_STUDENT_DOMAIN = (
+const ALLOWED_STUDENT_DOMAINS = (
   process.env.NEXT_PUBLIC_ALLOWED_STUDENT_DOMAIN ?? ""
 )
-  .trim()
-  .toLowerCase();
+  .split(",")
+  .map((d) => d.trim().toLowerCase().replace(/^@/, ""))
+  .filter(Boolean);
 
 export function isFirebaseConfigured(): boolean {
   return Boolean(
@@ -40,16 +41,37 @@ export function isTeacherEmail(email?: string | null): boolean {
   return getTeacherEmails().includes(email.trim().toLowerCase());
 }
 
+export function getAllowedStudentDomains(): string[] {
+  return ALLOWED_STUDENT_DOMAINS;
+}
+
 export function getAllowedStudentDomain(): string {
-  return ALLOWED_STUDENT_DOMAIN;
+  return ALLOWED_STUDENT_DOMAINS[0] ?? "";
 }
 
 export function isAllowedStudentEmail(email?: string | null): boolean {
   if (!email) return false;
   const normalized = email.trim().toLowerCase();
   if (isTeacherEmail(normalized)) return true;
-  if (!ALLOWED_STUDENT_DOMAIN) return true;
-  return normalized.endsWith(`@${ALLOWED_STUDENT_DOMAIN}`);
+  if (ALLOWED_STUDENT_DOMAINS.length === 0) return true;
+  return ALLOWED_STUDENT_DOMAINS.some((domain) =>
+    normalized.endsWith(`@${domain}`)
+  );
+}
+
+export function createGoogleProvider(options?: {
+  asTeacher?: boolean;
+}): GoogleAuthProvider {
+  const provider = new GoogleAuthProvider();
+  const params: Record<string, string> = {
+    prompt: "select_account",
+  };
+  // Pre-filter Google Workspace account chooser for students when a single school domain is configured
+  if (!options?.asTeacher && ALLOWED_STUDENT_DOMAINS.length === 1) {
+    params.hd = ALLOWED_STUDENT_DOMAINS[0];
+  }
+  provider.setCustomParameters(params);
+  return provider;
 }
 
 export interface FirebaseServices {
@@ -72,11 +94,7 @@ export function getFirebaseServices(): FirebaseServices | null {
   const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
   const auth = getAuth(app);
   const db = getFirestore(app);
-  const googleProvider = new GoogleAuthProvider();
-  googleProvider.setCustomParameters({
-    prompt: "select_account",
-    ...(ALLOWED_STUDENT_DOMAIN ? { hd: ALLOWED_STUDENT_DOMAIN } : {}),
-  });
+  const googleProvider = createGoogleProvider();
 
   cachedServices = { app, auth, db, googleProvider };
   return cachedServices;

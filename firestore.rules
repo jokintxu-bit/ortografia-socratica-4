@@ -3,21 +3,28 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
     function isSignedIn() {
-      return request.auth != null;
+      return request.auth != null && request.auth.token.email != null;
     }
 
-    // Sustituye o añade los correos del profesorado autorizado
+    // Añade aquí tu correo docente de @asob.es (y mantén otros correos docentes si los usas)
     function isTeacher() {
       return isSignedIn() &&
         request.auth.token.email in [
           'jokintxu@gmail.com'
+          // ,'tu-usuario@asob.es'
         ];
     }
 
-    // Opcional: si quieres restringir a un dominio escolar concreto, añade:
-    // && request.auth.token.email.matches('.*@tudominio\\.org$')
+    // Acepta correos @asob.es y posibles subdominios escolares (ej. @alumnos.asob.es)
+    function isSchoolAccount() {
+      return isSignedIn() &&
+        request.auth.token.email.matches('(?i)^[^@]+@([a-z0-9-]+\\.)?asob\\.es$');
+    }
+
     function isOwner(uid) {
-      return isSignedIn() && request.auth.uid == uid;
+      return isSignedIn() &&
+        request.auth.uid == uid &&
+        (isSchoolAccount() || isTeacher());
     }
 
     function canWriteOwnProgress(uid) {

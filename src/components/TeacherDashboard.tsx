@@ -34,6 +34,7 @@ export function TeacherDashboard() {
     hydrated,
     firebaseConfigured,
     authLoading,
+    signingIn,
     user,
     isTeacher,
     authError,
@@ -117,11 +118,14 @@ export function TeacherDashboard() {
           <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:justify-center">
             <button
               type="button"
-              onClick={() => void signInWithGoogle()}
-              className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-full border-b-4 border-sky-700 bg-sky-500 px-6 py-3 text-sm font-extrabold text-white transition-all hover:bg-sky-400 active:translate-y-0.5 active:border-b-0"
+              disabled={signingIn}
+              onClick={() => void signInWithGoogle({ asTeacher: true })}
+              className="inline-flex cursor-pointer items-center justify-center gap-2 rounded-full border-b-4 border-sky-700 bg-sky-500 px-6 py-3 text-sm font-extrabold text-white transition-all hover:bg-sky-400 active:translate-y-0.5 active:border-b-0 disabled:cursor-wait disabled:opacity-70"
             >
               <LogIn className="h-4 w-4" />
-              <span>Entrar con Google (Docente)</span>
+              <span>
+                {signingIn ? "Conectando..." : "Entrar con Google (Docente)"}
+              </span>
             </button>
             <Link
               href="/"

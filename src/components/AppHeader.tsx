@@ -22,6 +22,7 @@ export function AppHeader() {
     store,
     hydrated,
     firebaseConfigured,
+    signingIn,
     user,
     syncStatus,
     signInWithGoogle,
@@ -109,7 +110,10 @@ export function AppHeader() {
 
           {firebaseConfigured &&
             (user ? (
-              <div className="flex items-center gap-1.5 rounded-full border-2 border-sky-200 bg-sky-50 px-3 py-1 text-xs font-extrabold text-sky-900">
+              <div
+                className="flex items-center gap-1.5 rounded-full border-2 border-sky-200 bg-sky-50 px-3 py-1 text-xs font-extrabold text-sky-900"
+                title={user.email ?? undefined}
+              >
                 <Cloud
                   className={`h-3.5 w-3.5 ${
                     syncStatus === "error"
@@ -125,7 +129,8 @@ export function AppHeader() {
                 <button
                   type="button"
                   onClick={() => void signOutUser()}
-                  title="Cerrar sesión"
+                  title="Cerrar sesión / Cambiar de alumno"
+                  aria-label="Cerrar sesión"
                   className="ml-0.5 cursor-pointer rounded-full p-1 text-slate-500 transition-colors hover:bg-sky-200/70 hover:text-slate-900"
                 >
                   <LogOut className="h-3.5 w-3.5" />
@@ -134,11 +139,12 @@ export function AppHeader() {
             ) : (
               <button
                 type="button"
+                disabled={signingIn}
                 onClick={() => void signInWithGoogle()}
-                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-2 border-teal-300 bg-teal-500 px-3.5 py-1.5 text-xs font-extrabold text-white transition-colors hover:bg-teal-400 sm:text-sm"
+                className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-2 border-teal-300 bg-teal-500 px-3.5 py-1.5 text-xs font-extrabold text-white transition-colors hover:bg-teal-400 disabled:cursor-wait disabled:opacity-70 sm:text-sm"
               >
                 <LogIn className="h-3.5 w-3.5" />
-                <span>Entrar</span>
+                <span>{signingIn ? "Conectando..." : "Entrar"}</span>
               </button>
             ))}
 

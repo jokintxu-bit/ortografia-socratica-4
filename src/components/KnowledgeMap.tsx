@@ -143,11 +143,18 @@ export function KnowledgeMap() {
     store,
     hydrated,
     firebaseConfigured,
+    allowedStudentDomains,
+    signingIn,
     user,
     authError,
     signInWithGoogle,
     updateClassroom,
   } = useAppSession();
+
+  const schoolDomainLabel =
+    allowedStudentDomains.length > 0
+      ? allowedStudentDomains.map((d) => `@${d}`).join(" / ")
+      : null;
 
   const activeModules = SABER_CATALOG.filter((m) => m.status === "active");
   const totalPoints = Object.values(store.moduleProgress).reduce(
@@ -228,20 +235,43 @@ export function KnowledgeMap() {
 
               {firebaseConfigured && !user && (
                 <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-2xl border-2 border-teal-300 bg-white/95 px-4 py-3 shadow-xs">
-                  <div className="flex items-center gap-2.5 text-xs font-bold text-slate-700 sm:text-sm">
-                    <Cloud className="h-5 w-5 shrink-0 text-teal-600" />
+                  <div className="flex items-start gap-2.5 text-xs font-bold text-slate-700 sm:text-sm">
+                    <Cloud className="mt-0.5 h-5 w-5 shrink-0 text-teal-600" />
                     <span>
-                      Inicia sesión con Google para guardar tus medallas y que
-                      tu profe vea tu progreso.
+                      {schoolDomainLabel ? (
+                        <>
+                          Entra con tu cuenta del cole (
+                          <strong className="text-teal-800">
+                            {schoolDomainLabel}
+                          </strong>
+                          ) para guardar tus medallas y que tu profe vea tu
+                          progreso.{" "}
+                        </>
+                      ) : (
+                        <>
+                          Inicia sesión con tu cuenta Google escolar para
+                          guardar tus medallas y que tu profe vea tu progreso.{" "}
+                        </>
+                      )}
+                      <span className="font-semibold text-slate-500">
+                        (Opcional: también puedes practicar sin entrar).
+                      </span>
                     </span>
                   </div>
                   <button
                     type="button"
+                    disabled={signingIn}
                     onClick={() => void signInWithGoogle()}
-                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-b-4 border-teal-700 bg-teal-500 px-4 py-2 text-xs font-extrabold text-white transition-all hover:bg-teal-400 active:translate-y-0.5 active:border-b-0"
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border-b-4 border-teal-700 bg-teal-500 px-4 py-2 text-xs font-extrabold text-white transition-all hover:bg-teal-400 active:translate-y-0.5 active:border-b-0 disabled:cursor-wait disabled:opacity-70"
                   >
                     <LogIn className="h-3.5 w-3.5" />
-                    <span>Entrar con Google</span>
+                    <span>
+                      {signingIn
+                        ? "Conectando..."
+                        : schoolDomainLabel && allowedStudentDomains.length === 1
+                          ? `Entrar con @${allowedStudentDomains[0]}`
+                          : "Entrar con Google"}
+                    </span>
                   </button>
                 </div>
               )}
@@ -254,6 +284,11 @@ export function KnowledgeMap() {
                     <strong className="text-slate-900">
                       {store.studentProfile.displayName}
                     </strong>
+                    {user.email ? (
+                      <span className="ml-1 font-semibold text-slate-500">
+                        ({user.email})
+                      </span>
+                    ) : null}
                     . Tu grupo:
                   </span>
                   <select

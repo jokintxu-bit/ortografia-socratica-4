@@ -11,13 +11,16 @@ import {
   type ReactNode,
 } from "react";
 import {
+  getRedirectResult,
   onAuthStateChanged,
   signInWithPopup,
+  signInWithRedirect,
   signOut,
   type User,
 } from "firebase/auth";
 import {
-  getAllowedStudentDomain,
+  createGoogleProvider,
+  getAllowedStudentDomains,
   getFirebaseServices,
   isAllowedStudentEmail,
   isFirebaseConfigured,
@@ -37,14 +40,16 @@ import type { StudentProfile, StudentProgressStore } from "@/types/pedagogy";
 
 interface AppSessionContextValue {
   firebaseConfigured: boolean;
+  allowedStudentDomains: string[];
   authLoading: boolean;
+  signingIn: boolean;
   user: User | null;
   isTeacher: boolean;
   authError: string | null;
   syncStatus: "local" | "syncing" | "synced" | "error";
   store: StudentProgressStore;
   hydrated: boolean;
-  signInWithGoogle: () => Promise<void>;
+  signInWithGoogle: (options?: { asTeacher?: boolean }) => Promise<void>;
   signOutUser: () => Promise<void>;
   updateStore: (
     updater: (prev: StudentProgressStore) => StudentProgressStore
@@ -53,11 +58,45 @@ interface AppSessionContextValue {
   resetProgress: () => void;
 }
 
+function getFirebaseErrorCode(err: unknown): string {
+  if (err && typeof err === "object" && "code" in err) {
+    return String((err as { code?: string }).code ?? "");
+  }
+  return "";
+}
+
+function mapFirebaseAuthError(err: unknown): string | null {
+  const code = getFirebaseErrorCode(err);
+  if (
+    code === "auth/popup-closed-by-user" ||
+    code === "auth/cancelled-popup-request"
+  ) {
+    return null;
+  }
+  if (code === "auth/unauthorized-domain") {
+    return "Este dominio web no está autorizado en Firebase (Authentication → Settings → Authorized domains).";
+  }
+  if (
+    code === "auth/operation-not-allowed" ||
+    code === "auth/admin-restricted-operation"
+  ) {
+    return "El acceso con Google todavía no está activado en Firebase Authentication.";
+  }
+  if (code === "auth/network-request-failed") {
+    return "Sin conexión a internet. Comprueba el Wi-Fi del aula e inténtalo de nuevo.";
+  }
+  if (code === "auth/account-exists-with-different-credential") {
+    return "Esta cuenta ya existe con otro método de acceso.";
+  }
+  return `No se pudo iniciar sesión con Google Workspace${code ? ` (${code})` : ""}. Si Google muestra «Acceso bloqueado», el administrador del colegio debe autorizar la app.`;
+}
+
 const emptySubscribe = () => () => {};
 const AppSessionContext = createContext<AppSessionContextValue | null>(null);
 
 export function AppProviders({ children }: { children: ReactNode }) {
   const firebaseConfigured = isFirebaseConfigured();
+  const allowedStudentDomains = getAllowedStudentDomains();
 
   const hydrated = useSyncExternalStore(
     emptySubscribe,
@@ -76,6 +115,7 @@ export function AppProviders({ children }: { children: ReactNode }) {
     null
   );
   const [authLoading, setAuthLoading] = useState<boolean>(firebaseConfigured);
+  const [signingIn, setSigningIn] = useState<boolean>(false);
   const [authError, setAuthError] = useState<string | null>(null);
   const [syncStatus, setSyncStatus] = useState<
     "local" | "syncing" | "synced" | "error"
@@ -84,6 +124,7 @@ export function AppProviders({ children }: { children: ReactNode }) {
   const store = user && cloudStore ? cloudStore : localStore;
   const storeRef = useRef(store);
   const userRef = useRef<User | null>(null);
+  const signingInRef = useRef(false);
 
   useEffect(() => {
     storeRef.current = store;
@@ -103,6 +144,14 @@ export function AppProviders({ children }: { children: ReactNode }) {
       return;
     }
 
+    // Handle fallback redirect sign-in results on Chromebooks/iPads with blocked popups
+    void getRedirectResult(services.auth).catch((err) => {
+      const message = mapFirebaseAuthError(err);
+      if (message) {
+        setAuthError(message);
+      }
+    });
+
     const unsubscribe = onAuthStateChanged(services.auth, async (nextUser) => {
       if (!nextUser) {
         setUser(null);
@@ -114,9 +163,10 @@ export function AppProviders({ children }: { children: ReactNode }) {
       }
 
       if (!isAllowedStudentEmail(nextUser.email)) {
-        const domain = getAllowedStudentDomain();
+        const domains = getAllowedStudentDomains();
+        const formatted = domains.map((d) => `@${d}`).join(" o ");
         setAuthError(
-          `Usa tu cuenta escolar (@${domain}) para acceder a la clase.`
+          `Usa tu cuenta del colegio (${formatted}) en lugar de un correo personal.`
         );
         await signOut(services.auth);
         setUser(null);
@@ -158,24 +208,44 @@ export function AppProviders({ children }: { children: ReactNode }) {
     return () => unsubscribe();
   }, [firebaseConfigured]);
 
-  const signInWithGoogle = useCallback(async () => {
-    const services = getFirebaseServices();
-    if (!services) return;
-    setAuthError(null);
-    try {
-      await signInWithPopup(services.auth, services.googleProvider);
-    } catch (err) {
-      const code =
-        err && typeof err === "object" && "code" in err
-          ? String((err as { code?: string }).code)
-          : "";
-      if (code !== "auth/popup-closed-by-user") {
-        setAuthError(
-          "No se pudo completar el inicio de sesión con Google. Inténtalo de nuevo."
-        );
+  const signInWithGoogle = useCallback(
+    async (options?: { asTeacher?: boolean }) => {
+      const services = getFirebaseServices();
+      if (!services || signingInRef.current) return;
+      signingInRef.current = true;
+      setSigningIn(true);
+      setAuthError(null);
+      const provider = createGoogleProvider({ asTeacher: options?.asTeacher });
+      try {
+        await signInWithPopup(services.auth, provider);
+      } catch (err) {
+        const code = getFirebaseErrorCode(err);
+        if (
+          code === "auth/popup-blocked" ||
+          code === "auth/operation-not-supported-in-this-environment"
+        ) {
+          try {
+            await signInWithRedirect(services.auth, provider);
+            return;
+          } catch (redirectErr) {
+            const message = mapFirebaseAuthError(redirectErr);
+            if (message) {
+              setAuthError(message);
+            }
+            return;
+          }
+        }
+        const message = mapFirebaseAuthError(err);
+        if (message) {
+          setAuthError(message);
+        }
+      } finally {
+        signingInRef.current = false;
+        setSigningIn(false);
       }
-    }
-  }, []);
+    },
+    []
+  );
 
   const signOutUser = useCallback(async () => {
     const services = getFirebaseServices();
@@ -249,7 +319,9 @@ export function AppProviders({ children }: { children: ReactNode }) {
     <AppSessionContext.Provider
       value={{
         firebaseConfigured,
+        allowedStudentDomains,
         authLoading,
+        signingIn,
         user,
         isTeacher,
         authError,
