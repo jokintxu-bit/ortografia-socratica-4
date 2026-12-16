@@ -1,0 +1,871 @@
+[
+  {
+    "id": "drd-01",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "mochila:",
+    "errorPattern": "Dos puntos antes de anunciar una enumeración",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Llevo cuatro cosas en la",
+      "sentenceAfter": "cuaderno, estuche, agenda y botella de agua.",
+      "options": ["mochila,", "mochila:"],
+      "correctOption": "mochila:"
+    },
+    "deducedRuleSummary": "¡Muy bien! Cuando anunciamos que vamos a empezar una enumeración («cuatro cosas en la mochila: ...»), colocamos dos puntos (:).",
+    "socraticTree": [
+      {
+        "id": "drd-01-s1",
+        "question": "Lee la oración: «Llevo cuatro cosas en la mochila ____ cuaderno, estuche, agenda y botella». ¿Qué viene justo después del hueco?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La lista anunciada con las cuatro cosas",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una pregunta nueva",
+            "isCorrect": false,
+            "gentleHint": "Mira que antes dijimos «cuatro cosas» y justo después las nombramos una a una."
+          }
+        ]
+      },
+      {
+        "id": "drd-01-s2",
+        "question": "¿Qué signo usamos para presentar o anunciar una enumeración?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La coma (,)",
+            "isCorrect": false,
+            "gentleHint": "La coma separa las cosas dentro de la lista, pero para anunciarla antes usamos dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "Los dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-01-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "mochila,",
+            "isCorrect": false,
+            "gentleHint": "Al anunciar la lista de cuatro cosas, necesita dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "mochila:",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "estas,",
+      "correctWord": "estas:",
+      "tokens": [
+        { "text": "Mis" },
+        { "text": "tres" },
+        { "text": "frutas" },
+        { "text": "favoritas" },
+        { "text": "son" },
+        { "text": "estas,", "isErrorTarget": true, "correction": "estas:" },
+        { "text": "fresa," },
+        { "text": "pera" },
+        { "text": "y" },
+        { "text": "mandarina", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "drd-02",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "colores:",
+    "errorPattern": "Dos puntos antes de una lista de elementos",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "colores,",
+      "correctWord": "colores:",
+      "tokens": [
+        { "text": "Para" },
+        { "text": "pintar" },
+        { "text": "el" },
+        { "text": "arcoíris" },
+        { "text": "usamos" },
+        { "text": "estos" },
+        { "text": "colores,", "isErrorTarget": true, "correction": "colores:" },
+        { "text": "rojo," },
+        { "text": "naranja," },
+        { "text": "amarillo" },
+        { "text": "y" },
+        { "text": "verde", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! Después de «estos colores» abrimos la enumeración con dos puntos (:) para que el lector sepa que empieza la lista.",
+    "socraticTree": [
+      {
+        "id": "drd-02-s1",
+        "question": "Fíjate en «usamos estos colores ____ rojo, naranja, amarillo y verde». ¿Qué anuncia la expresión «estos colores»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Anuncia una lista de colores que viene a continuación",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es el final de la oración",
+            "isCorrect": false,
+            "gentleHint": "Aún falta leer los colores de la lista."
+          }
+        ]
+      },
+      {
+        "id": "drd-02-s2",
+        "question": "¿Qué signo corresponde justo antes de empezar una lista anunciada?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "La coma separa «rojo, naranja, amarillo», pero antes de empezar la lista van dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "Dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-02-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "colores:",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "colores,",
+            "isCorrect": false,
+            "gentleHint": "Cambia la coma por dos puntos para abrir la enumeración."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En la granja escuela vimos muchos",
+      "sentenceAfter": "cabras, gallinas, ovejas y dos ponis.",
+      "options": ["animales:", "animales,"],
+      "correctOption": "animales:"
+    }
+  },
+  {
+    "id": "drd-03",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "abuelo:",
+    "errorPattern": "Dos puntos tras el saludo de una carta o postal",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Querido",
+      "sentenceAfter": "Hoy hemos ido de excursión al acuario y me he acordado mucho de ti.",
+      "options": ["abuelo:", "abuelo,"],
+      "correctOption": "abuelo:"
+    },
+    "deducedRuleSummary": "¡Genial! En español, después del saludo de una carta, postal o correo («Querido abuelo:») siempre se ponen dos puntos (:).",
+    "socraticTree": [
+      {
+        "id": "drd-03-s1",
+        "question": "Lee el comienzo: «Querido abuelo ____ Hoy hemos ido de excursión...». ¿Qué parte de una carta es «Querido abuelo»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El saludo inicial de la carta",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La firma del final",
+            "isCorrect": false,
+            "gentleHint": "Está al principio y se dirige a la persona a la que escribimos."
+          }
+        ]
+      },
+      {
+        "id": "drd-03-s2",
+        "question": "En español, ¿qué signo colocamos siempre al terminar el saludo de una carta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "¡Cuidado! En inglés se usa coma («Dear Grandpa,»), pero en español siempre ponemos dos puntos (:)."
+          },
+          {
+            "id": "b",
+            "text": "Dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-03-s3",
+        "question": "¿Cuál es la opción correcta en español?",
+        "options": [
+          {
+            "id": "a",
+            "text": "abuelo,",
+            "isCorrect": false,
+            "gentleHint": "Tras el saludo de una carta en español van dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "abuelo:",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "tía,",
+      "correctWord": "tía:",
+      "tokens": [
+        { "text": "Querida" },
+        { "text": "tía,", "isErrorTarget": true, "correction": "tía:" },
+        { "text": "Muchas" },
+        { "text": "gracias" },
+        { "text": "por" },
+        { "text": "el" },
+        { "text": "libro" },
+        { "text": "de" },
+        { "text": "dinosaurios", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "drd-04",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "amiga:",
+    "errorPattern": "Dos puntos tras el saludo en notas y correos",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "amiga,",
+      "correctWord": "amiga:",
+      "tokens": [
+        { "text": "Hola," },
+        { "text": "amiga,", "isErrorTarget": true, "correction": "amiga:" },
+        { "text": "Te" },
+        { "text": "invito" },
+        { "text": "a" },
+        { "text": "mi" },
+        { "text": "fiesta" },
+        { "text": "de" },
+        { "text": "cumpleaños" },
+        { "text": "el" },
+        { "text": "sábado", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! También en invitaciones, notas y correos electrónicos usamos dos puntos (:) al cerrar el saludo («Hola, amiga:»).",
+    "socraticTree": [
+      {
+        "id": "drd-04-s1",
+        "question": "Observa «Hola, amiga ____ Te invito a mi fiesta...». ¿Qué función tiene «Hola, amiga»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Es el saludo de una invitación o nota",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una lista de invitados",
+            "isCorrect": false,
+            "gentleHint": "Está saludando a su amiga antes de empezar el mensaje."
+          }
+        ]
+      },
+      {
+        "id": "drd-04-s2",
+        "question": "¿Con qué signo cerramos el saludo antes de empezar el mensaje con mayúscula («Te invito...»)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con coma (,)",
+            "isCorrect": false,
+            "gentleHint": "Fíjate que «Te» empieza con mayúscula porque el saludo se cierra con dos puntos."
+          }
+        ]
+      },
+      {
+        "id": "drd-04-s3",
+        "question": "¿Cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "amiga:",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "amiga,",
+            "isCorrect": false,
+            "gentleHint": "Al terminar el saludo en español ponemos dos puntos."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Estimada",
+      "sentenceAfter": "Le enviamos nuestro mural para el pasillo de 4.º.",
+      "options": ["profesora:", "profesora,"],
+      "correctOption": "profesora:"
+    }
+  },
+  {
+    "id": "drd-05",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "preguntó:",
+    "errorPattern": "Dos puntos antes de las palabras exactas de un personaje",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El zorro miró el mapa y",
+      "sentenceAfter": "«¿Seguimos el sendero del río?».",
+      "options": ["preguntó,", "preguntó:"],
+      "correctOption": "preguntó:"
+    },
+    "deducedRuleSummary": "¡Exacto! Cuando un narrador introduce las palabras exactas de un personaje («preguntó:», «dijo:», «respondió:»), siempre escribimos dos puntos (:).",
+    "socraticTree": [
+      {
+        "id": "drd-05-s1",
+        "question": "Mira lo que viene justo después de «preguntó»: «¿Seguimos el sendero del río?». ¿Quién dice esas palabras?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Son las palabras exactas que dice el personaje (el zorro)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es el título del libro",
+            "isCorrect": false,
+            "gentleHint": "Las comillas muestran exactamente lo que preguntó el zorro."
+          }
+        ]
+      },
+      {
+        "id": "drd-05-s2",
+        "question": "¿Qué signo va justo antes de copiar las palabras exactas de un personaje?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "En español, detrás de «dijo», «preguntó» o «respondió» van dos puntos antes de la cita."
+          }
+        ]
+      },
+      {
+        "id": "drd-05-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "preguntó,",
+            "isCorrect": false,
+            "gentleHint": "Coloca dos puntos antes de abrir las palabras exactas del personaje."
+          },
+          {
+            "id": "b",
+            "text": "preguntó:",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "dijo,",
+      "correctWord": "dijo:",
+      "tokens": [
+        { "text": "La" },
+        { "text": "capitana" },
+        { "text": "del" },
+        { "text": "barco" },
+        { "text": "dijo,", "isErrorTarget": true, "correction": "dijo:" },
+        { "text": "«¡Tierra" },
+        { "text": "a" },
+        { "text": "la" },
+        { "text": "vista!»", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "drd-06",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "exclamó:",
+    "errorPattern": "Dos puntos antes de una cita o intervención en un cuento",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "exclamó;",
+      "correctWord": "exclamó:",
+      "tokens": [
+        { "text": "Al" },
+        { "text": "abrir" },
+        { "text": "el" },
+        { "text": "cofre," },
+        { "text": "Sofía" },
+        { "text": "exclamó;", "isErrorTarget": true, "correction": "exclamó:" },
+        { "text": "«¡Está" },
+        { "text": "lleno" },
+        { "text": "de" },
+        { "text": "brújulas" },
+        { "text": "antiguas!»", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! Delante de las palabras literales de un personaje tras «exclamó», «susurró» o «contestó» escribimos siempre dos puntos (:).",
+    "socraticTree": [
+      {
+        "id": "drd-06-s1",
+        "question": "Observa «Sofía exclamó ____ «¡Está lleno de brújulas antiguas!»». ¿Qué introduce el verbo «exclamó»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Introduce lo que dijo Sofía palabra por palabra",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Termina el cuento",
+            "isCorrect": false,
+            "gentleHint": "Justo después aparecen las palabras exactas de Sofía entre comillas."
+          }
+        ]
+      },
+      {
+        "id": "drd-06-s2",
+        "question": "¿Qué signo debemos usar antes de esas palabras exactas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Punto y coma (;)",
+            "isCorrect": false,
+            "gentleHint": "El punto y coma no introduce citas; para presentar lo que dice alguien usamos dos puntos."
+          },
+          {
+            "id": "b",
+            "text": "Dos puntos (:)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-06-s3",
+        "question": "¿Cuál es la palabra bien puntuada?",
+        "options": [
+          {
+            "id": "a",
+            "text": "exclamó:",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "exclamó;",
+            "isCorrect": false,
+            "gentleHint": "Antes de la cita textual van dos puntos."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El mago levantó la varita y",
+      "sentenceAfter": "«¡Que comience el espectáculo!».",
+      "options": ["anunció:", "anunció,"],
+      "correctOption": "anunció:"
+    }
+  },
+  {
+    "id": "drd-07",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "—¡Qué",
+    "errorPattern": "Raya de diálogo (—) al inicio de la intervención de un personaje",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el cuento, el lobo saludó al entrar:",
+      "sentenceAfter": "alegría volver a veros en el bosque!",
+      "options": [":¡Qué", "—¡Qué"],
+      "correctOption": "—¡Qué"
+    },
+    "deducedRuleSummary": "¡Muy bien! En los diálogos de los cuentos usamos la raya (—) pegada a la primera palabra para indicar que empieza a hablar un personaje.",
+    "socraticTree": [
+      {
+        "id": "drd-07-s1",
+        "question": "En un cuento, cuando un personaje empieza a hablar en un diálogo, ¿cómo sabemos dónde empieza su voz?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con una raya de diálogo (—) delante de su primera palabra",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Repitiendo otra vez los dos puntos (:)",
+            "isCorrect": false,
+            "gentleHint": "Los dos puntos ya cerraron la frase anterior; para dar paso a la voz del personaje usamos una raya (—)."
+          }
+        ]
+      },
+      {
+        "id": "drd-07-s2",
+        "question": "¿La raya de diálogo (—) se coloca pegada a la primera palabra que dice el personaje?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, va pegada al comienzo de la intervención: «—¡Qué...»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, se pone solo al final del cuento",
+            "isCorrect": false,
+            "gentleHint": "Siempre va al principio de cada intervención para avisar al lector de que habla un personaje."
+          }
+        ]
+      },
+      {
+        "id": "drd-07-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": ":¡Qué",
+            "isCorrect": false,
+            "gentleHint": "Para abrir la voz de un personaje en un diálogo usamos la raya (—)."
+          },
+          {
+            "id": "b",
+            "text": "—¡Qué",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": ":¿Tienes",
+      "correctWord": "—¿Tienes",
+      "tokens": [
+        { "text": ":¿Tienes", "isErrorTarget": true, "correction": "—¿Tienes" },
+        { "text": "la" },
+        { "text": "linterna" },
+        { "text": "lista" },
+        { "text": "para" },
+        { "text": "explorar" },
+        { "text": "la" },
+        { "text": "cueva?" }
+      ]
+    }
+  },
+  {
+    "id": "drd-08",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "—¡Claro",
+    "errorPattern": "Raya de diálogo (—) al cambiar de personaje",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": ",¡Claro",
+      "correctWord": "—¡Claro",
+      "tokens": [
+        { "text": "—¿Jugamos" },
+        { "text": "una" },
+        { "text": "partida" },
+        { "text": "de" },
+        { "text": "oca?" },
+        { "text": ",¡Claro", "isErrorTarget": true, "correction": "—¡Claro" },
+        { "text": "que" },
+        { "text": "sí!" }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! Cada vez que cambia el personaje que habla en un diálogo, abrimos una nueva raya (—) para diferenciar las dos voces.",
+    "socraticTree": [
+      {
+        "id": "drd-08-s1",
+        "question": "Lee las dos frases: primero alguien pregunta «—¿Jugamos una partida de oca?» y luego otra persona responde «¡Claro que sí!». ¿Cuántos personajes hablan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Hablan dos personajes distintos (uno pregunta y otro responde)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Es una enumeración de juegos",
+            "isCorrect": false,
+            "gentleHint": "Hay una pregunta y una respuesta: es una conversación entre dos personajes."
+          }
+        ]
+      },
+      {
+        "id": "drd-08-s2",
+        "question": "¿Qué signo debemos poner al empezar a hablar el segundo personaje?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Una coma (,)",
+            "isCorrect": false,
+            "gentleHint": "La coma no marca el turno de un personaje nuevo; necesitamos una raya de diálogo (—)."
+          },
+          {
+            "id": "b",
+            "text": "Una raya de diálogo (—)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-08-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "—¡Claro",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": ",¡Claro",
+            "isCorrect": false,
+            "gentleHint": "Al empezar la respuesta del segundo personaje va una raya (—)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "—¿Has visto mis gafas de bucear?",
+      "sentenceAfter": "están encima de tu toalla.",
+      "options": ["—Sí,", ",Sí,"],
+      "correctOption": "—Sí,"
+    }
+  },
+  {
+    "id": "drd-09",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "—preguntó",
+    "errorPattern": "Raya de diálogo (—) para introducir la aclaración del narrador",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "—¿Dónde hemos dejado el mapa del tesoro?",
+      "sentenceAfter": "Nora mirando su mochila.",
+      "options": ["—preguntó", ":preguntó"],
+      "correctOption": "—preguntó"
+    },
+    "deducedRuleSummary": "¡Genial! Cuando el narrador aclara quién habla después de un diálogo («—preguntó Nora.»), también usamos una raya (—) pegada al verbo del narrador (y en minúscula).",
+    "socraticTree": [
+      {
+        "id": "drd-09-s1",
+        "question": "Observa las palabras «preguntó Nora mirando su mochila». ¿Las dice Nora en voz alta o las explica el narrador del cuento?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Las explica el narrador para aclarar quién habló",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Las dice Nora en voz alta",
+            "isCorrect": false,
+            "gentleHint": "Nora solo dijo «¿Dónde hemos dejado el mapa del tesoro?». Lo demás lo cuenta el narrador."
+          }
+        ]
+      },
+      {
+        "id": "drd-09-s2",
+        "question": "¿Qué signo separa las palabras del personaje de la aclaración del narrador?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Dos puntos (:)",
+            "isCorrect": false,
+            "gentleHint": "Los dos puntos se ponen antes de empezar una cita; después del diálogo usamos otra raya (—)."
+          },
+          {
+            "id": "b",
+            "text": "Una raya (—) pegada a la palabra del narrador: «—preguntó»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-09-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": ":preguntó",
+            "isCorrect": false,
+            "gentleHint": "Para separar la voz del personaje de la aclaración del narrador usamos una raya (—)."
+          },
+          {
+            "id": "b",
+            "text": "—preguntó",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": ":respondió",
+      "correctWord": "—respondió",
+      "tokens": [
+        { "text": "—Yo" },
+        { "text": "lo" },
+        { "text": "guardé" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "bolsillo" },
+        { "text": "pequeño" },
+        { "text": ":respondió", "isErrorTarget": true, "correction": "—respondió" },
+        { "text": "Lucas" },
+        { "text": "sonriendo", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "drd-10",
+    "moduleId": "dos-puntos-raya-dialogo",
+    "targetWord": "—dijo",
+    "errorPattern": "Raya de diálogo (—) encerrando un inciso del narrador en mitad del diálogo",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "(dijo",
+      "correctWord": "—dijo",
+      "tokens": [
+        { "text": "—Si" },
+        { "text": "nos" },
+        { "text": "damos" },
+        { "text": "prisa" },
+        { "text": "(dijo", "isErrorTarget": true, "correction": "—dijo" },
+        { "text": "el" },
+        { "text": "zorro—," },
+        { "text": "llegaremos" },
+        { "text": "antes" },
+        { "text": "del" },
+        { "text": "atardecer", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! Cuando el narrador interrumpe un diálogo por la mitad («—dijo el zorro—»), su comentario se encierra entre dos rayas (—...—), igual que dos brazos que lo sostienen.",
+    "socraticTree": [
+      {
+        "id": "drd-10-s1",
+        "question": "Mira en medio de la frase del zorro: «dijo el zorro—». ¿Quién interviene ahí un momento antes de que siga hablando el zorro?",
+        "options": [
+          {
+            "id": "a",
+            "text": "El narrador, que aclara quién está hablando",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Un personaje nuevo que grita",
+            "isCorrect": false,
+            "gentleHint": "«dijo el zorro» es la explicación del narrador intercalada en medio del diálogo."
+          }
+        ]
+      },
+      {
+        "id": "drd-10-s2",
+        "question": "Fíjate que al final de «el zorro—» ya hay una raya de cierre. ¿Qué signo debe abrir esa aclaración del narrador?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Un paréntesis (",
+            "isCorrect": false,
+            "gentleHint": "En los diálogos de cuentos no usamos paréntesis para «dijo...», sino rayas de diálogo (—)."
+          },
+          {
+            "id": "b",
+            "text": "Otra raya de diálogo (—): «—dijo el zorro—»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "drd-10-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "—dijo",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "(dijo",
+            "isCorrect": false,
+            "gentleHint": "Cambia el paréntesis por una raya de diálogo (—)."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "—¡Mira qué huella tan grande!",
+      "sentenceAfter": "el explorador—. Seguro que es de un oso.",
+      "options": ["—susurró", "(susurró"],
+      "correctOption": "—susurró"
+    }
+  }
+]

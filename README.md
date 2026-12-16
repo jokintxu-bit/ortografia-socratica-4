@@ -7,8 +7,8 @@ Entrenador ortográfico interactivo para **4.º de Educación Primaria (9-10 añ
 
 ## Características
 
-- **Mapa de Saberes LOMLOE (2.º Ciclo):** 4 módulos activos (*Sílaba, Tónica y Guion*, *Sonidos C/Q/Z, G/GU/GÜ, R/RR y MP/MB*, *Uso inicial de B/V y H* y *Mayúsculas y Signos Básicos*) + 4 bloques previstos para la Fase 2 (*Próximamente*).
-- **Ciclo Socrático («¡Pensemos juntos!»):** Ante un error, evita el rojo agresivo y despliega un diálogo guiado con pistas suaves en tonos ámbar acompañado por el zorro tutor.
+- **Mapa de Saberes LOMLOE completo (2.º Ciclo · 8 módulos activos · 80 retos):** *Sílaba, Tónica y Guion*, *Sonidos C/Q/Z, G/GU/GÜ, R/RR y MP/MB*, *Uso inicial de B/V y H*, *Mayúsculas y Signos Básicos*, *Agudas, Llanas y Esdrújulas*, *Palabras con -Z y -D al Final*, *Sonidos J/G y LL/Y* y *Dos Puntos y Raya de Diálogo* (10 retos cada uno).
+- **Ciclo Socrático («¡Pensemos juntos!»):** Ante un error, evita el rojo agresivo y despliega un diálogo guiado con pistas suaves en tonos ámbar acompañado por el zorro tutor, con orden de opciones aleatorizado por sesión.
 - **Repetición adaptativa:** Los retos resueltos con ayuda socrática regresan más adelante en la sesión con una oración diferente.
 - **Panel Docente (`/docente`):** Métricas locales en `localStorage` y sincronización en la nube con Firebase Auth + Firestore (colección `students_4p`, compartiendo proyecto con 5.º de Primaria).
 

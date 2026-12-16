@@ -1,0 +1,867 @@
+[
+  {
+    "id": "zd-01",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "pez",
+    "errorPattern": "Terminación en -z (plural en -ces)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Vimos un",
+      "sentenceAfter": "de colores naranjas nadando en el estanque.",
+      "options": ["ped", "pez"],
+      "correctOption": "pez"
+    },
+    "deducedRuleSummary": "¡Muy bien! Como el plural es «peces» (terminado en «-ces»), el singular se escribe siempre con «z» al final: «pez».",
+    "socraticTree": [
+      {
+        "id": "zd-01-s1",
+        "question": "Usa el truco del plural: si hay muchos, ¿cómo decimos?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Decimos «peces» (termina en «-ces»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Decimos «pedes» (termina en «-des»)",
+            "isCorrect": false,
+            "gentleHint": "Piensa en el acuario: no hay «pedes», hay «peces»."
+          }
+        ]
+      },
+      {
+        "id": "zd-01-s2",
+        "question": "Cuando el plural de una palabra termina en «-ces», ¿en qué letra termina su singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En «d»",
+            "isCorrect": false,
+            "gentleHint": "La «d» da plural en «-des»; el plural en «-ces» viene siempre de la «z»."
+          },
+          {
+            "id": "b",
+            "text": "En «z»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-01-s3",
+        "question": "Entonces, ¿cómo se escribe el singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ped",
+            "isCorrect": false,
+            "gentleHint": "De «peces» sacamos «pez» con «z»."
+          },
+          {
+            "id": "b",
+            "text": "pez",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "lud",
+      "correctWord": "luz",
+      "tokens": [
+        { "text": "Abre" },
+        { "text": "la" },
+        { "text": "persiana" },
+        { "text": "para" },
+        { "text": "que" },
+        { "text": "entre" },
+        { "text": "la" },
+        { "text": "lud", "isErrorTarget": true, "correction": "luz" },
+        { "text": "del" },
+        { "text": "sol", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "zd-02",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "pared",
+    "errorPattern": "Terminación en -d (plural en -des)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "parez",
+      "correctWord": "pared",
+      "tokens": [
+        { "text": "Colgamos" },
+        { "text": "el" },
+        { "text": "mapa" },
+        { "text": "del" },
+        { "text": "mundo" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "parez", "isErrorTarget": true, "correction": "pared" },
+        { "text": "del" },
+        { "text": "aula", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! Como el plural es «paredes» (acabado en «-des»), el singular termina siempre en «d»: «pared».",
+    "socraticTree": [
+      {
+        "id": "zd-02-s1",
+        "question": "Pasa la palabra a plural: si una clase tiene cuatro, ¿cómo se dicen?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Cuatro «pareces»",
+            "isCorrect": false,
+            "gentleHint": "Dilo en voz alta: las cuatro «paredes» de la habitación."
+          },
+          {
+            "id": "b",
+            "text": "Cuatro «paredes» (termina en «-des»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-02-s2",
+        "question": "Si el plural termina en «-des», ¿qué letra va al final del singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «d»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «z»",
+            "isCorrect": false,
+            "gentleHint": "La «d» de «paredes» nos chiva directamente que acaba en «d»."
+          }
+        ]
+      },
+      {
+        "id": "zd-02-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "pared",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "parez",
+            "isCorrect": false,
+            "gentleHint": "De «paredes» viene «pared» con «d»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El portero atrapó el balón antes de que tocara la",
+      "sentenceAfter": "de la portería.",
+      "options": ["rez", "red"],
+      "correctOption": "red"
+    }
+  },
+  {
+    "id": "zd-03",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "lápiz",
+    "errorPattern": "Terminación en -z (plural en -ces)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Afilé mi",
+      "sentenceAfter": "antes de empezar el dibujo del paisaje.",
+      "options": ["lápiz", "lápid"],
+      "correctOption": "lápiz"
+    },
+    "deducedRuleSummary": "¡Genial! Su plural es «lápices» (acabado en «-ces»), así que el singular termina en «z»: «lápiz».",
+    "socraticTree": [
+      {
+        "id": "zd-03-s1",
+        "question": "Si tienes una caja entera, ¿qué tienes dentro?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Muchos «lápices» (acaba en «-ces»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Muchos «lápides» (acaba en «-des»)",
+            "isCorrect": false,
+            "gentleHint": "En el estuche guardamos «lápices» de colores."
+          }
+        ]
+      },
+      {
+        "id": "zd-03-s2",
+        "question": "Cuando el plural acaba en «-ces», ¿con qué letra acaba el singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «d»",
+            "isCorrect": false,
+            "gentleHint": "El cambio «-ces» ↔ «-z» siempre nos indica «z»."
+          },
+          {
+            "id": "b",
+            "text": "Con «z»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-03-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "lápid",
+            "isCorrect": false,
+            "gentleHint": "De «lápices» sacamos «lápiz» con «z»."
+          },
+          {
+            "id": "b",
+            "text": "lápiz",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "arrod",
+      "correctWord": "arroz",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "comedor" },
+        { "text": "había" },
+        { "text": "arrod", "isErrorTarget": true, "correction": "arroz" },
+        { "text": "con" },
+        { "text": "verduras" },
+        { "text": "de" },
+        { "text": "primer" },
+        { "text": "plato", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "zd-04",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "ciudad",
+    "errorPattern": "Terminación en -d (sustantivos en -dad)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "ciudaz",
+      "correctWord": "ciudad",
+      "tokens": [
+        { "text": "Bilbao" },
+        { "text": "es" },
+        { "text": "una" },
+        { "text": "ciudaz", "isErrorTarget": true, "correction": "ciudad" },
+        { "text": "rodeada" },
+        { "text": "de" },
+        { "text": "montes" },
+        { "text": "verdes", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! El plural es «ciudades» (con «-des»), así que termina en «d». Además, todas las palabras terminadas en «-dad» se escriben con «d».",
+    "socraticTree": [
+      {
+        "id": "zd-04-s1",
+        "question": "¿Cuál es el plural de «ciudad»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«ciudades» (acaba en «-des»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«ciudaces» (acaba en «-ces»)",
+            "isCorrect": false,
+            "gentleHint": "En el mapa de España vemos muchas «ciudades»."
+          }
+        ]
+      },
+      {
+        "id": "zd-04-s2",
+        "question": "Como el plural es «ciudades», ¿qué letra va al final del singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «z»",
+            "isCorrect": false,
+            "gentleHint": "La «d» de «ciudades» nos indica que acaba en «d»."
+          },
+          {
+            "id": "b",
+            "text": "La «d»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-04-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ciudad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "ciudaz",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: «ciudades» → «ciudad»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "A veces cuesta decir toda la",
+      "sentenceAfter": "cuando hemos roto algo sin querer.",
+      "options": ["verdaz", "verdad"],
+      "correctOption": "verdad"
+    }
+  },
+  {
+    "id": "zd-05",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "nariz",
+    "errorPattern": "Terminación en -z (plural en -ces)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El muñeco de nieve tenía una zanahoria por",
+      "sentenceAfter": "y dos botones por ojos.",
+      "options": ["narid", "nariz"],
+      "correctOption": "nariz"
+    },
+    "deducedRuleSummary": "¡Exacto! El plural es «narices» (acabado en «-ces»), por lo que el singular acaba siempre en «z»: «nariz».",
+    "socraticTree": [
+      {
+        "id": "zd-05-s1",
+        "question": "Piensa en el plural: dos muñecos de nieve tienen dos...",
+        "options": [
+          {
+            "id": "a",
+            "text": "«narides»",
+            "isCorrect": false,
+            "gentleHint": "Escúchalo bien: decimos «narices»."
+          },
+          {
+            "id": "b",
+            "text": "«narices» (acaba en «-ces»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-05-s2",
+        "question": "Si el plural termina en «-ces», ¿en qué letra termina el singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En «z»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En «d»",
+            "isCorrect": false,
+            "gentleHint": "Solo las palabras con plural en «-des» terminan en «d»."
+          }
+        ]
+      },
+      {
+        "id": "zd-05-s3",
+        "question": "¿Cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "narid",
+            "isCorrect": false,
+            "gentleHint": "De «narices» sacamos «nariz» con «z»."
+          },
+          {
+            "id": "b",
+            "text": "nariz",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "raíd",
+      "correctWord": "raíz",
+      "tokens": [
+        { "text": "La" },
+        { "text": "raíd", "isErrorTarget": true, "correction": "raíz" },
+        { "text": "del" },
+        { "text": "pino" },
+        { "text": "absorbe" },
+        { "text": "agua" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "tierra", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "zd-06",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "amistad",
+    "errorPattern": "Terminación en -d (plural en -des)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "amistaz",
+      "correctWord": "amistad",
+      "tokens": [
+        { "text": "La" },
+        { "text": "amistaz", "isErrorTarget": true, "correction": "amistad" },
+        { "text": "se" },
+        { "text": "cuida" },
+        { "text": "escuchando" },
+        { "text": "y" },
+        { "text": "ayudando" },
+        { "text": "a" },
+        { "text": "los" },
+        { "text": "demás", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! Su plural es «amistades» (en «-des»), así que el singular termina en «d»: «amistad».",
+    "socraticTree": [
+      {
+        "id": "zd-06-s1",
+        "question": "¿Cómo es el plural de «amistad»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«amistades» (termina en «-des»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«amistaces» (termina en «-ces»)",
+            "isCorrect": false,
+            "gentleHint": "Cuando conoces a mucha gente haces nuevas «amistades»."
+          }
+        ]
+      },
+      {
+        "id": "zd-06-s2",
+        "question": "Si su plural termina en «-des», ¿qué letra va al final del singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «z»",
+            "isCorrect": false,
+            "gentleHint": "El plural «-des» siempre corresponde a «d» al final."
+          },
+          {
+            "id": "b",
+            "text": "La «d»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-06-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "amistad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "amistaz",
+            "isCorrect": false,
+            "gentleHint": "De «amistades» viene «amistad» con «d»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El guepardo corre a una",
+      "sentenceAfter": "impresionante por la sabana.",
+      "options": ["velocidaz", "velocidad"],
+      "correctOption": "velocidad"
+    }
+  },
+  {
+    "id": "zd-07",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "nuez",
+    "errorPattern": "Terminación en -z (plural en -ces)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La ardilla escondió una",
+      "sentenceAfter": "debajo de las hojas secas del otoño.",
+      "options": ["nuez", "nued"],
+      "correctOption": "nuez"
+    },
+    "deducedRuleSummary": "¡Muy bien! Como el plural es «nueces» (terminado en «-ces»), el singular termina en «z»: «nuez».",
+    "socraticTree": [
+      {
+        "id": "zd-07-s1",
+        "question": "Si la ardilla recoge muchas, ¿qué guarda para el invierno?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Muchas «nuedes»",
+            "isCorrect": false,
+            "gentleHint": "Piensa en el fruto seco: decimos «nueces»."
+          },
+          {
+            "id": "b",
+            "text": "Muchas «nueces» (termina en «-ces»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-07-s2",
+        "question": "¿Qué letra final produce el plural «-ces»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La letra «z»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La letra «d»",
+            "isCorrect": false,
+            "gentleHint": "La «d» forma plurales en «-des»; la «z» forma plurales en «-ces»."
+          }
+        ]
+      },
+      {
+        "id": "zd-07-s3",
+        "question": "¿Cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "nued",
+            "isCorrect": false,
+            "gentleHint": "Como su plural es «nueces», el singular acaba en «z»."
+          },
+          {
+            "id": "b",
+            "text": "nuez",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "disfrad",
+      "correctWord": "disfraz",
+      "tokens": [
+        { "text": "Para" },
+        { "text": "carnaval" },
+        { "text": "me" },
+        { "text": "hice" },
+        { "text": "un" },
+        { "text": "disfrad", "isErrorTarget": true, "correction": "disfraz" },
+        { "text": "de" },
+        { "text": "astronauta" },
+        { "text": "con" },
+        { "text": "cartón", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "zd-08",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "mitad",
+    "errorPattern": "Terminación en -d (plural en -des)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "mitaz",
+      "correctWord": "mitad",
+      "tokens": [
+        { "text": "Compartí" },
+        { "text": "la" },
+        { "text": "mitaz", "isErrorTarget": true, "correction": "mitad" },
+        { "text": "de" },
+        { "text": "mi" },
+        { "text": "manzana" },
+        { "text": "con" },
+        { "text": "mi" },
+        { "text": "compañero", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Fantástico! El plural es «mitades» (terminado en «-des»), así que el singular se escribe con «d» al final: «mitad».",
+    "socraticTree": [
+      {
+        "id": "zd-08-s1",
+        "question": "Si partimos una naranja en dos partes iguales, tenemos dos...",
+        "options": [
+          {
+            "id": "a",
+            "text": "«mitaces»",
+            "isCorrect": false,
+            "gentleHint": "En matemáticas decimos dos «mitades»."
+          },
+          {
+            "id": "b",
+            "text": "«mitades» (termina en «-des»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-08-s2",
+        "question": "Si su plural acaba en «-des», ¿en qué letra termina el singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En «d»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En «z»",
+            "isCorrect": false,
+            "gentleHint": "Mira la consonante de «mitades»: es la «d»."
+          }
+        ]
+      },
+      {
+        "id": "zd-08-s3",
+        "question": "¿Cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "mitad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "mitaz",
+            "isCorrect": false,
+            "gentleHint": "De «mitades» viene «mitad» con «d»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "del jardín estaba recién regado esta mañana.",
+      "options": ["céspez", "césped"],
+      "correctOption": "césped"
+    }
+  },
+  {
+    "id": "zd-09",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "avestruz",
+    "errorPattern": "Terminación en -z (plural en -ces)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "es el ave más grande y rápida corriendo sobre la tierra.",
+      "options": ["avestrud", "avestruz"],
+      "correctOption": "avestruz"
+    },
+    "deducedRuleSummary": "¡Muy bien! Como el plural es «avestruces» (acabado en «-ces»), el singular termina en «z»: «avestruz».",
+    "socraticTree": [
+      {
+        "id": "zd-09-s1",
+        "question": "Si vemos una manada con varios de estos animales, ¿cómo se llaman en plural?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«avestruces» (termina en «-ces»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«avestrudes» (termina en «-des»)",
+            "isCorrect": false,
+            "gentleHint": "Pruébalo en voz alta: decimos varios «avestruces»."
+          }
+        ]
+      },
+      {
+        "id": "zd-09-s2",
+        "question": "El plural «-ces» nos confirma que el singular acaba en...",
+        "options": [
+          {
+            "id": "a",
+            "text": "En «d»",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la pareja fija: «-ces» siempre viene de «-z»."
+          },
+          {
+            "id": "b",
+            "text": "En «z»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-09-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "avestrud",
+            "isCorrect": false,
+            "gentleHint": "De «avestruces» obtenemos «avestruz» con «z»."
+          },
+          {
+            "id": "b",
+            "text": "avestruz",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "altavod",
+      "correctWord": "altavoz",
+      "tokens": [
+        { "text": "Por" },
+        { "text": "el" },
+        { "text": "altavod", "isErrorTarget": true, "correction": "altavoz" },
+        { "text": "del" },
+        { "text": "patio" },
+        { "text": "anunciaron" },
+        { "text": "el" },
+        { "text": "inicio" },
+        { "text": "del" },
+        { "text": "festival", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "zd-10",
+    "moduleId": "palabras-terminadas-z-d",
+    "targetWord": "edad",
+    "errorPattern": "Terminación en -d (plural en -des)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "edaz",
+      "correctWord": "edad",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "prima" },
+        { "text": "tiene" },
+        { "text": "la" },
+        { "text": "misma" },
+        { "text": "edaz", "isErrorTarget": true, "correction": "edad" },
+        { "text": "que" },
+        { "text": "yo", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! Como el plural es «edades» (en «-des»), el singular termina en «d»: «edad».",
+    "socraticTree": [
+      {
+        "id": "zd-10-s1",
+        "question": "Pasa la palabra a plural: «un juego para todas las...»",
+        "options": [
+          {
+            "id": "a",
+            "text": "«edaces»",
+            "isCorrect": false,
+            "gentleHint": "Seguro que lo has leído en juegos de mesa: «para todas las edades»."
+          },
+          {
+            "id": "b",
+            "text": "«edades» (termina en «-des»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "zd-10-s2",
+        "question": "Si el plural es «edades», ¿con qué letra termina el singular?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «d»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «z»",
+            "isCorrect": false,
+            "gentleHint": "La «d» de «edades» nos confirma que acaba en «d»."
+          }
+        ]
+      },
+      {
+        "id": "zd-10-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "edad",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "edaz",
+            "isCorrect": false,
+            "gentleHint": "De «edades» sacamos «edad» con «d»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Dormir bien y hacer deporte son muy importantes para la",
+      "sentenceAfter": "de todo el cuerpo.",
+      "options": ["saluz", "salud"],
+      "correctOption": "salud"
+    }
+  }
+]

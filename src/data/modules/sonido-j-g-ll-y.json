@@ -1,0 +1,870 @@
+[
+  {
+    "id": "jgly-01",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "girasol",
+    "errorPattern": "Sonido J fuerte con g (ge/gi) por familia de palabras",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "del huerto siempre orienta sus pétalos amarillos hacia la luz.",
+      "options": ["jirasol", "girasol"],
+      "correctOption": "girasol"
+    },
+    "deducedRuleSummary": "¡Muy bien! «Girasol» viene de «girar» + «sol». Como el verbo «girar» se escribe con «g», toda su familia (giro, giratorio, girasol) lleva «g».",
+    "socraticTree": [
+      {
+        "id": "jgly-01-s1",
+        "question": "Fíjate en el nombre de esta flor: «girasol». ¿De qué verbo viene su primera parte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Del verbo «girar» (dar vueltas buscando el sol)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "De la palabra «jirafa»",
+            "isCorrect": false,
+            "gentleHint": "Piensa en lo que hace esta flor con la luz: gira siguiendo al sol."
+          }
+        ]
+      },
+      {
+        "id": "jgly-01-s2",
+        "question": "Si «girar» y «giro» se escriben con «g», ¿qué letra lleva «girasol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «j», porque cambia en las palabras compuestas",
+            "isCorrect": false,
+            "gentleHint": "Las familias de palabras siempre mantienen la misma letra original."
+          },
+          {
+            "id": "b",
+            "text": "La «g», igual que «girar» y «giro»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-01-s3",
+        "question": "Entonces, ¿cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "jirasol",
+            "isCorrect": false,
+            "gentleHint": "Viene de «girar», así que se escribe con «g»."
+          },
+          {
+            "id": "b",
+            "text": "girasol",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "jigante",
+      "correctWord": "gigante",
+      "tokens": [
+        { "text": "En" },
+        { "text": "el" },
+        { "text": "cuento" },
+        { "text": "vivía" },
+        { "text": "un" },
+        { "text": "jigante", "isErrorTarget": true, "correction": "gigante" },
+        { "text": "muy" },
+        { "text": "amable" },
+        { "text": "que" },
+        { "text": "cuidaba" },
+        { "text": "el" },
+        { "text": "bosque", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "jgly-02",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "viaje",
+    "errorPattern": "Palabras terminadas en -aje y -eje con j",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "viage",
+      "correctWord": "viaje",
+      "tokens": [
+        { "text": "Durante" },
+        { "text": "el" },
+        { "text": "viage", "isErrorTarget": true, "correction": "viaje" },
+        { "text": "en" },
+        { "text": "tren" },
+        { "text": "vimos" },
+        { "text": "montañas" },
+        { "text": "nevadas", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Estupendo! Las palabras terminadas en «-aje» y «-eje» (viaje, paisaje, equipaje, garaje, despeje) se escriben siempre con «j».",
+    "socraticTree": [
+      {
+        "id": "jgly-02-s1",
+        "question": "Escucha el final de la palabra «viaje». ¿Con qué terminación acaba?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «-aje»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «-ger»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en las últimas letras: vi-AJE (como «paisaje» o «equipaje»)."
+          }
+        ]
+      },
+      {
+        "id": "jgly-02-s2",
+        "question": "Las palabras acabadas en «-aje» y «-eje» (como «paisaje», «garaje» o «traje»), ¿se escriben con «j» o con «g»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «g»",
+            "isCorrect": false,
+            "gentleHint": "Recuerda: todas las terminaciones en «-aje» y «-eje» van con «j»."
+          },
+          {
+            "id": "b",
+            "text": "Siempre con «j»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-02-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "viaje",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "viage",
+            "isCorrect": false,
+            "gentleHint": "Como termina en «-aje», va con «j»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Desde lo alto de la colina pintamos un",
+      "sentenceAfter": "precioso con acuarelas.",
+      "options": ["paisage", "paisaje"],
+      "correctOption": "paisaje"
+    }
+  },
+  {
+    "id": "jgly-03",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "recoger",
+    "errorPattern": "Verbos terminados en -ger y -gir con g",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Antes de salir al recreo ayudamos a",
+      "sentenceAfter": "todos los juegos de mesa de la estantería.",
+      "options": ["recoger", "recojer"],
+      "correctOption": "recoger"
+    },
+    "deducedRuleSummary": "¡Genial! Todos los verbos terminados en «-ger» y «-gir» (recoger, elegir, proteger, dirigir) se escriben con «g», excepto solo dos: «tejer» y «crujir».",
+    "socraticTree": [
+      {
+        "id": "jgly-03-s1",
+        "question": "¿En qué terminación acaba el verbo «recoger»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Termina en «-ger»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Termina en «-aje»",
+            "isCorrect": false,
+            "gentleHint": "Es un verbo en infinitivo acabado en «-ger» (de la familia de «coger»)."
+          }
+        ]
+      },
+      {
+        "id": "jgly-03-s2",
+        "question": "Los verbos acabados en «-ger» y «-gir» se escriben con «g» (salvo «tejer» y «crujir»). ¿Es «recoger» una de las dos excepciones?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, es una excepción",
+            "isCorrect": false,
+            "gentleHint": "Las únicas dos excepciones son «tejer» y «crujir». «Recoger» sigue la regla normal con «g»."
+          },
+          {
+            "id": "b",
+            "text": "No, así que se escribe con «g»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-03-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "recojer",
+            "isCorrect": false,
+            "gentleHint": "Como termina en «-ger» y no es «tejer», lleva «g»."
+          },
+          {
+            "id": "b",
+            "text": "recoger",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "elejir",
+      "correctWord": "elegir",
+      "tokens": [
+        { "text": "Hoy" },
+        { "text": "podemos" },
+        { "text": "elejir", "isErrorTarget": true, "correction": "elegir" },
+        { "text": "un" },
+        { "text": "cuento" },
+        { "text": "nuevo" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "biblioteca", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "jgly-04",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "reloj",
+    "errorPattern": "Sonido J al final de palabra y familia léxica (reloj, relojero)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "relog",
+      "correctWord": "reloj",
+      "tokens": [
+        { "text": "El" },
+        { "text": "relog", "isErrorTarget": true, "correction": "reloj" },
+        { "text": "de" },
+        { "text": "arena" },
+        { "text": "marca" },
+        { "text": "dos" },
+        { "text": "minutos" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "juego", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! El sonido fuerte de «j» al final de palabra se escribe siempre con «j» (reloj, boj), y toda su familia conserva la «j» (relojero, relojería).",
+    "socraticTree": [
+      {
+        "id": "jgly-04-s1",
+        "question": "Fíjate en la última letra de «reloj». ¿Suena fuerte al final de la palabra?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, suena el sonido fuerte de «j» justo al final",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, suena suave como «gato»",
+            "isCorrect": false,
+            "gentleHint": "Dilo en voz alta: re-LOJ. Suena el sonido fuerte de la «j»."
+          }
+        ]
+      },
+      {
+        "id": "jgly-04-s2",
+        "question": "Además, piensa en su familia: «relojero», «relojería». ¿Con qué letra se escriben tanto la palabra como su familia?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «g»",
+            "isCorrect": false,
+            "gentleHint": "La «g» solo suena fuerte delante de «e» o «i», nunca al final de palabra."
+          },
+          {
+            "id": "b",
+            "text": "Con «j»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-04-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "reloj",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "relog",
+            "isCorrect": false,
+            "gentleHint": "El sonido fuerte final siempre se escribe con «j»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "arregló la aguja rota del despertador de mi abuela.",
+      "options": ["relojero", "relogero"],
+      "correctOption": "relojero"
+    }
+  },
+  {
+    "id": "jgly-05",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "tijeras",
+    "errorPattern": "Vocabulario frecuente con je/ji (tijeras, jirafa, jinete)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Recortamos las estrellas de cartulina con unas",
+      "sentenceAfter": "de punta redonda.",
+      "options": ["tigeras", "tijeras"],
+      "correctOption": "tijeras"
+    },
+    "deducedRuleSummary": "¡Estupendo! «Tijeras» (y palabras cotidianas con «je/ji» como «jirafa», «jinete» o «berenjena») se escribe siempre con «j».",
+    "socraticTree": [
+      {
+        "id": "jgly-05-s1",
+        "question": "Piensa en palabras de la misma familia que «tijeras», como «tijeretazo» o «tijerita». ¿Qué letra escuchas y ves en medio?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La «j» de «tijeras»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La «g» suave de «gato»",
+            "isCorrect": false,
+            "gentleHint": "Suena fuerte: ti-JE-ras, y se escribe con «j»."
+          }
+        ]
+      },
+      {
+        "id": "jgly-05-s2",
+        "question": "Si no pertenece a una familia con «g» (como «girar» o «gente»), ¿cómo se escribe «tijeras»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «g»: «tigeras»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate bien en cómo aparece escrita en la caja de material escolar: «tijeras» lleva «j»."
+          },
+          {
+            "id": "b",
+            "text": "Con «j»: «tijeras»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-05-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "tijeras",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "tigeras",
+            "isCorrect": false,
+            "gentleHint": "«Tijeras» siempre se escribe con «j»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "girafa",
+      "correctWord": "jirafa",
+      "tokens": [
+        { "text": "La" },
+        { "text": "girafa", "isErrorTarget": true, "correction": "jirafa" },
+        { "text": "alcanzaba" },
+        { "text": "las" },
+        { "text": "hojas" },
+        { "text": "más" },
+        { "text": "altas" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "acacia", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "jgly-06",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "castillo",
+    "errorPattern": "Palabras terminadas en -illo con ll",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "castiyo",
+      "correctWord": "castillo",
+      "tokens": [
+        { "text": "Construimos" },
+        { "text": "un" },
+        { "text": "castiyo", "isErrorTarget": true, "correction": "castillo" },
+        { "text": "de" },
+        { "text": "arena" },
+        { "text": "con" },
+        { "text": "cuatro" },
+        { "text": "torres", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! Todas las palabras terminadas en «-illo» y «-illa» (castillo, cepillo, bocadillo, silla) se escriben siempre con «ll».",
+    "socraticTree": [
+      {
+        "id": "jgly-06-s1",
+        "question": "Escucha el final de «castillo». ¿Con qué terminación acaba?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «-illo»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «-ey»",
+            "isCorrect": false,
+            "gentleHint": "Escucha el final despacio: cas-ti-LLO."
+          }
+        ]
+      },
+      {
+        "id": "jgly-06-s2",
+        "question": "Las palabras terminadas en «-illo» y «-illa» (como «cepillo», «martillo», «bocadillo»), ¿con qué letra se escriben SIEMPRE?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «y»",
+            "isCorrect": false,
+            "gentleHint": "Esta es una de las reglas sin excepciones del español: «-illo» y «-illa» van siempre con «ll»."
+          },
+          {
+            "id": "b",
+            "text": "Con «ll»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-06-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "castiyo",
+            "isCorrect": false,
+            "gentleHint": "Al terminar en «-illo», lleva siempre «ll»."
+          },
+          {
+            "id": "b",
+            "text": "castillo",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Llevé un",
+      "sentenceAfter": "de queso y tomate para almorzar en la excursión.",
+      "options": ["bocadiyo", "bocadillo"],
+      "correctOption": "bocadillo"
+    }
+  },
+  {
+    "id": "jgly-07",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "ardilla",
+    "errorPattern": "Palabras terminadas en -illa con ll",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Una",
+      "sentenceAfter": "subió rapidísima por el tronco del pino.",
+      "options": ["ardilla", "ardiya"],
+      "correctOption": "ardilla"
+    },
+    "deducedRuleSummary": "¡Genial! Como termina en «-illa», se escribe siempre con «ll»: «ardilla» (igual que «silla», «semilla» o «zapatilla»).",
+    "socraticTree": [
+      {
+        "id": "jgly-07-s1",
+        "question": "¿Cuál es la terminación final de «ardilla»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "«-illa»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«-aje»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en las últimas letras: ar-di-LLA."
+          }
+        ]
+      },
+      {
+        "id": "jgly-07-s2",
+        "question": "¿Cómo se escriben todas las palabras acabadas en «-illa»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Unas con «y» y otras con «ll»",
+            "isCorrect": false,
+            "gentleHint": "¡Qué suerte! Todas las palabras en «-illo» y «-illa» van con «ll» sin excepción."
+          },
+          {
+            "id": "b",
+            "text": "Todas se escriben con «ll»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-07-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "ardiya",
+            "isCorrect": false,
+            "gentleHint": "Termina en «-illa», así que va con «ll»."
+          },
+          {
+            "id": "b",
+            "text": "ardilla",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "semiya",
+      "correctWord": "semilla",
+      "tokens": [
+        { "text": "Plantamos" },
+        { "text": "una" },
+        { "text": "semiya", "isErrorTarget": true, "correction": "semilla" },
+        { "text": "de" },
+        { "text": "alubia" },
+        { "text": "en" },
+        { "text": "un" },
+        { "text": "vaso" },
+        { "text": "con" },
+        { "text": "algodón", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "jgly-08",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "calle",
+    "errorPattern": "Terminaciones -alle, -elle, -ello con ll",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "caye",
+      "correctWord": "calle",
+      "tokens": [
+        { "text": "Antes" },
+        { "text": "de" },
+        { "text": "cruzar" },
+        { "text": "la" },
+        { "text": "caye", "isErrorTarget": true, "correction": "calle" },
+        { "text": "miramos" },
+        { "text": "bien" },
+        { "text": "a" },
+        { "text": "ambos" },
+        { "text": "lados", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! Las palabras terminadas en «-alle», «-elle» y «-ello» (calle, valle, muelle, camello, cuello) se escriben con «ll».",
+    "socraticTree": [
+      {
+        "id": "jgly-08-s1",
+        "question": "Observa la terminación de «calle» (igual que «valle» o «muelle»). ¿Cómo termina?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En «-alle»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En «-ay»",
+            "isCorrect": false,
+            "gentleHint": "Escucha despacio: ca-LLE (como «valle»)."
+          }
+        ]
+      },
+      {
+        "id": "jgly-08-s2",
+        "question": "Las palabras que acaban en «-alle», «-elle» o «-ello» (valle, muelle, sello, camello), ¿qué letra llevan?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Se escriben con «ll»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Se escriben con «y»",
+            "isCorrect": false,
+            "gentleHint": "Fíjate en «valle», «muelle», «cuello» y «calle»: todas llevan «ll»."
+          }
+        ]
+      },
+      {
+        "id": "jgly-08-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "calle",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "caye",
+            "isCorrect": false,
+            "gentleHint": "«Calle» se escribe con «ll»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Los barcos de pesca regresaron al",
+      "sentenceAfter": "al atardecer.",
+      "options": ["mueye", "muelle"],
+      "correctOption": "muelle"
+    }
+  },
+  {
+    "id": "jgly-09",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "jersey",
+    "errorPattern": "Palabras terminadas en diptongo con sonido /i/ → -y",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Como hacía fresco por la mañana, me puse un",
+      "sentenceAfter": "de lana verde.",
+      "options": ["jersei", "jersey"],
+      "correctOption": "jersey"
+    },
+    "deducedRuleSummary": "¡Fantástico! Cuando una palabra termina en el sonido «i» formando diptongo (sin tilde), se escribe con «y» al final: «jersey», «hoy», «muy», «ley».",
+    "socraticTree": [
+      {
+        "id": "jgly-09-s1",
+        "question": "Escucha el final de «jersey»: jer-SEY. La última sílaba suena como un diptongo acabado en «i» sin fuerza extra. ¿Cómo escribimos ese sonido final?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «y» al final, como en «hoy», «muy» y «rey»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Con «ll» al final",
+            "isCorrect": false,
+            "gentleHint": "Ninguna palabra en español termina en «ll»; para el sonido /i/ en diptongo final usamos «y»."
+          }
+        ]
+      },
+      {
+        "id": "jgly-09-s2",
+        "question": "Recuerda: si la «i» final llevara tilde (como «colibrí» o «esquí»), iría con «í». En «jersey» la fuerza está en «e» (jer-SEY), así que va con...",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «i» latina",
+            "isCorrect": false,
+            "gentleHint": "Cuando forma diptongo al final sin tilde, en español escribimos «y»."
+          },
+          {
+            "id": "b",
+            "text": "Con «y» («jersey»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-09-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "jersei",
+            "isCorrect": false,
+            "gentleHint": "Acaba en diptongo «ey» sin tilde, así que se escribe con «y»."
+          },
+          {
+            "id": "b",
+            "text": "jersey",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "hoi",
+      "correctWord": "hoy",
+      "tokens": [
+        { "text": "Desde" },
+        { "text": "hoi", "isErrorTarget": true, "correction": "hoy" },
+        { "text": "empezamos" },
+        { "text": "el" },
+        { "text": "proyecto" },
+        { "text": "sobre" },
+        { "text": "los" },
+        { "text": "planetas", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "jgly-10",
+    "moduleId": "sonido-j-g-ll-y",
+    "targetWord": "rey",
+    "errorPattern": "Final en -y y plural en -yes (rey/reyes, ley/leyes)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "rei",
+      "correctWord": "rey",
+      "tokens": [
+        { "text": "En" },
+        { "text": "la" },
+        { "text": "partida" },
+        { "text": "de" },
+        { "text": "ajedrez" },
+        { "text": "hay" },
+        { "text": "que" },
+        { "text": "proteger" },
+        { "text": "al" },
+        { "text": "rei", "isErrorTarget": true, "correction": "rey" },
+        { "text": "en" },
+        { "text": "todo" },
+        { "text": "momento", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! «Rey» termina en «y» porque acaba en diptongo sin tilde, y además su plural «reyes» mantiene la «y» (igual que «ley → leyes» y «buey → bueyes»).",
+    "socraticTree": [
+      {
+        "id": "jgly-10-s1",
+        "question": "Pasa la palabra a plural: en el ajedrez hay dos...",
+        "options": [
+          {
+            "id": "a",
+            "text": "«reyes» (con «y»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "«relles» (con «ll»)",
+            "isCorrect": false,
+            "gentleHint": "El plural de «rey» se escribe con «y»: «reyes»."
+          }
+        ]
+      },
+      {
+        "id": "jgly-10-s2",
+        "question": "Y en singular, como acaba en el diptongo «ey» sin tilde, ¿con qué letra termina?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Con «i» latina",
+            "isCorrect": false,
+            "gentleHint": "Las palabras acabadas en diptongo «ay, ey, oy, uy» llevan «y» al final."
+          },
+          {
+            "id": "b",
+            "text": "Con «y»: «rey»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "jgly-10-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "rey",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "rei",
+            "isCorrect": false,
+            "gentleHint": "Se escribe con «y» al final: «rey»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el tablero de ajedrez hay dos",
+      "sentenceAfter": "uno blanco y otro negro.",
+      "options": ["relles", "reyes"],
+      "correctOption": "reyes"
+    }
+  }
+]

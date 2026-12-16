@@ -57,7 +57,7 @@
     "title": "Agudas, Llanas y Esdrújulas",
     "subtitle": "Primeras reglas de la tilde según la sílaba tónica",
     "curriculumRef": "LOMLOE · 2.º Ciclo · Iniciación a la acentuación",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "Type",
     "accentColor": "violet",
     "description": "Clasifica palabras según el lugar de su sílaba tónica y descubre por qué llevan tilde palabras como balón, árbol o brújula.",
@@ -70,12 +70,12 @@
     "title": "Palabras con -Z y -D al Final",
     "subtitle": "Truco del plural para distinguir -z/-ces y -d/-des",
     "curriculumRef": "LOMLOE · 2.º Ciclo · Ortografía de consonantes finales",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "BookOpen",
     "accentColor": "amber",
     "description": "Usa el plural de palabras como pez (peces) o pared (paredes) para saber al instante si terminan en z o en d.",
     "badgeName": "Maestro del Plural",
-    "totalChallenges": 8
+    "totalChallenges": 10
   },
   {
     "id": "sonido-j-g-ll-y",
@@ -83,12 +83,12 @@
     "title": "Sonidos J/G y LL/Y",
     "subtitle": "Palabras con je/ji, ge/gi y finales en -illo/-illa o -y",
     "curriculumRef": "LOMLOE · 2.º Ciclo · Familias de palabras y terminaciones",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "HelpCircle",
     "accentColor": "sky",
     "description": "Descubre pistas sencillas para escribir bien palabras como reloj, girasol, castillo y jersey.",
     "badgeName": "Cazador de Sonidos",
-    "totalChallenges": 8
+    "totalChallenges": 10
   },
   {
     "id": "dos-puntos-raya-dialogo",
@@ -96,11 +96,11 @@
     "title": "Dos Puntos y Raya de Diálogo",
     "subtitle": "Cómo presentar listas y conversaciones en cuentos",
     "curriculumRef": "LOMLOE · 2.º Ciclo · Puntuación de textos narrativos",
-    "status": "coming_soon",
+    "status": "active",
     "icon": "Scale",
     "accentColor": "indigo",
     "description": "Aprende a usar los dos puntos antes de una enumeración y la raya para dar voz a los personajes de tus historias.",
     "badgeName": "Contador de Historias",
-    "totalChallenges": 8
+    "totalChallenges": 10
   }
 ]

@@ -1,0 +1,864 @@
+[
+  {
+    "id": "ale-01",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "balón",
+    "errorPattern": "Palabra aguda con tilde terminada en -n",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el recreo chutamos el",
+      "sentenceAfter": "muy alto por encima de la portería.",
+      "options": ["balon", "balón"],
+      "correctOption": "balón"
+    },
+    "deducedRuleSummary": "¡Muy bien! «Balón» tiene la sílaba tónica al final (ba-LÓN), así que es aguda; como acaba en «n», lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-01-s1",
+        "question": "Pronuncia «balón» en voz alta: ba-LÓN. ¿Cuál es la sílaba que suena con más fuerza?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La última sílaba («lón»): es una palabra aguda",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La primera sílaba («ba»): es una palabra llana",
+            "isCorrect": false,
+            "gentleHint": "Prueba a decir «BÁ-lon» y luego «ba-LÓN». La fuerza cae al final."
+          }
+        ]
+      },
+      {
+        "id": "ale-01-s2",
+        "question": "Las palabras agudas llevan tilde cuando terminan en vocal, «n» o «s». ¿En qué letra termina «balón»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Termina en «l», así que no lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "Fíjate bien en la última letra de la palabra: ba-ló-N."
+          },
+          {
+            "id": "b",
+            "text": "Termina en «n», así que SÍ lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-01-s3",
+        "question": "Entonces, ¿cómo se escribe correctamente?",
+        "options": [
+          {
+            "id": "a",
+            "text": "balon",
+            "isCorrect": false,
+            "gentleHint": "Como es aguda terminada en «n», necesita tilde en la «ó»."
+          },
+          {
+            "id": "b",
+            "text": "balón",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "camion",
+      "correctWord": "camión",
+      "tokens": [
+        { "text": "Un" },
+        { "text": "camion", "isErrorTarget": true, "correction": "camión" },
+        { "text": "de" },
+        { "text": "bomberos" },
+        { "text": "pasó" },
+        { "text": "por" },
+        { "text": "delante" },
+        { "text": "del" },
+        { "text": "parque", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ale-02",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "compás",
+    "errorPattern": "Palabra aguda con tilde terminada en -s",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "compas",
+      "correctWord": "compás",
+      "tokens": [
+        { "text": "Dibujamos" },
+        { "text": "un" },
+        { "text": "círculo" },
+        { "text": "perfecto" },
+        { "text": "con" },
+        { "text": "el" },
+        { "text": "compas", "isErrorTarget": true, "correction": "compás" },
+        { "text": "en" },
+        { "text": "clase", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Genial! «Compás» (com-PÁS) es aguda y termina en «s», por eso lleva tilde en la última sílaba.",
+    "socraticTree": [
+      {
+        "id": "ale-02-s1",
+        "question": "Di en voz alta «compás» (com-PÁS). ¿Dónde suena más fuerte la voz?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la penúltima sílaba («com»)",
+            "isCorrect": false,
+            "gentleHint": "No decimos «CÓM-pas», decimos «com-PÁS»."
+          },
+          {
+            "id": "b",
+            "text": "En la última sílaba («pás»): es aguda",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-02-s2",
+        "question": "Si es aguda y acaba en «s», ¿cumple la regla para llevar tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, porque las agudas acabadas en vocal, «n» o «s» llevan tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, las agudas acabadas en «s» nunca llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "Recuerda las tres letras clave de las agudas: vocal, «n» o «s»."
+          }
+        ]
+      },
+      {
+        "id": "ale-02-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "compás",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "compas",
+            "isCorrect": false,
+            "gentleHint": "Al ser aguda acabada en «s», lleva tilde en la «á»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "escolar nos deja cada mañana en la puerta del colegio.",
+      "options": ["autobús", "autobus"],
+      "correctOption": "autobús"
+    }
+  },
+  {
+    "id": "ale-03",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "colibrí",
+    "errorPattern": "Palabra aguda con tilde terminada en vocal",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "En el documental vimos un pequeño",
+      "sentenceAfter": "volando rapidísimo cerca de una flor.",
+      "options": ["colibrí", "colibri"],
+      "correctOption": "colibrí"
+    },
+    "deducedRuleSummary": "¡Estupendo! «Colibrí» (co-li-BRÍ) es una palabra aguda que termina en vocal («i»), así que siempre lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-03-s1",
+        "question": "Separa «colibrí» en golpes de voz: co-li-BRÍ. ¿Qué tipo de palabra es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Aguda, porque la sílaba tónica es la última («brí»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Esdrújula, porque la sílaba tónica es la primera",
+            "isCorrect": false,
+            "gentleHint": "Fíjate al pronunciarla: cargamos la voz justo al final, en «brí»."
+          }
+        ]
+      },
+      {
+        "id": "ale-03-s2",
+        "question": "¿En qué letra termina «colibrí»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En consonante «r»",
+            "isCorrect": false,
+            "gentleHint": "Mira la última letra: co-li-br-Í."
+          },
+          {
+            "id": "b",
+            "text": "En vocal («i»), así que por ser aguda lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-03-s3",
+        "question": "¿Cómo debe escribirse?",
+        "options": [
+          {
+            "id": "a",
+            "text": "colibri",
+            "isCorrect": false,
+            "gentleHint": "Las palabras agudas terminadas en vocal siempre llevan tilde."
+          },
+          {
+            "id": "b",
+            "text": "colibrí",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "sofa",
+      "correctWord": "sofá",
+      "tokens": [
+        { "text": "Mi" },
+        { "text": "gato" },
+        { "text": "duerme" },
+        { "text": "la" },
+        { "text": "siesta" },
+        { "text": "en" },
+        { "text": "el" },
+        { "text": "sofa", "isErrorTarget": true, "correction": "sofá" },
+        { "text": "del" },
+        { "text": "salón", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ale-04",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "reloj",
+    "errorPattern": "Palabra aguda sin tilde (no termina en vocal, n ni s)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "relój",
+      "correctWord": "reloj",
+      "tokens": [
+        { "text": "Miré" },
+        { "text": "el" },
+        { "text": "relój", "isErrorTarget": true, "correction": "reloj" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "clase" },
+        { "text": "para" },
+        { "text": "ver" },
+        { "text": "la" },
+        { "text": "hora", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Reloj» (re-LOJ) es aguda, pero termina en «j» (que no es vocal, ni «n», ni «s»), así que NO lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-04-s1",
+        "question": "Pronuncia «reloj» (re-LOJ). ¿Dónde lleva el golpe de voz?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la última sílaba («loj»): es aguda",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la penúltima sílaba («re»): es llana",
+            "isCorrect": false,
+            "gentleHint": "No decimos «RÉ-loj», decimos «re-LOJ»."
+          }
+        ]
+      },
+      {
+        "id": "ale-04-s2",
+        "question": "Ahora mira la última letra: «j». ¿Es vocal, «n» o «s»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, es una de esas tres",
+            "isCorrect": false,
+            "gentleHint": "La «j» es una consonante distinta de «n» y de «s»."
+          },
+          {
+            "id": "b",
+            "text": "No, así que esta palabra aguda NO lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-04-s3",
+        "question": "Entonces, ¿cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "reloj",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "relój",
+            "isCorrect": false,
+            "gentleHint": "Como termina en «j», no lleva tilde."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "del jardín se movía despacio sobre una hoja húmeda.",
+      "options": ["caracól", "caracol"],
+      "correctOption": "caracol"
+    }
+  },
+  {
+    "id": "ale-05",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "árbol",
+    "errorPattern": "Palabra llana con tilde terminada en -l",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "Nos sentamos a leer a la sombra de un gran",
+      "sentenceAfter": "en el parque.",
+      "options": ["arbol", "árbol"],
+      "correctOption": "árbol"
+    },
+    "deducedRuleSummary": "¡Exacto! «Árbol» (ÁR-bol) tiene la sílaba tónica en la penúltima posición (es llana) y termina en «l» (ni vocal, ni «n», ni «s»), por eso lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-05-s1",
+        "question": "Pronuncia «árbol» despacio: ÁR-bol. ¿Qué sílaba suena más fuerte?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La última («bol»): es aguda",
+            "isCorrect": false,
+            "gentleHint": "No decimos «ar-BOL», decimos «ÁR-bol»."
+          },
+          {
+            "id": "b",
+            "text": "La penúltima («ár»): es una palabra llana",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-05-s2",
+        "question": "Las llanas llevan tilde justo al revés que las agudas: cuando NO terminan en vocal, «n» ni «s». ¿En qué acaba «árbol»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Acaba en «l», así que SÍ lleva tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Acaba en vocal, así que no lleva tilde",
+            "isCorrect": false,
+            "gentleHint": "Mira la última letra: ár-bo-L."
+          }
+        ]
+      },
+      {
+        "id": "ale-05-s3",
+        "question": "¿Cuál es la forma correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "arbol",
+            "isCorrect": false,
+            "gentleHint": "Como es llana y acaba en «l», lleva tilde en la «á»."
+          },
+          {
+            "id": "b",
+            "text": "árbol",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "trebol",
+      "correctWord": "trébol",
+      "tokens": [
+        { "text": "Encontramos" },
+        { "text": "un" },
+        { "text": "trebol", "isErrorTarget": true, "correction": "trébol" },
+        { "text": "de" },
+        { "text": "cuatro" },
+        { "text": "hojas" },
+        { "text": "junto" },
+        { "text": "al" },
+        { "text": "camino", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ale-06",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "lápiz",
+    "errorPattern": "Palabra llana con tilde terminada en -z",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "lapiz",
+      "correctWord": "lápiz",
+      "tokens": [
+        { "text": "Pásame" },
+        { "text": "el" },
+        { "text": "lapiz", "isErrorTarget": true, "correction": "lápiz" },
+        { "text": "verde" },
+        { "text": "para" },
+        { "text": "colorear" },
+        { "text": "el" },
+        { "text": "bosque", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Lápiz» (LÁ-piz) es una palabra llana terminada en «z», y como no termina en vocal, «n» ni «s», lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-06-s1",
+        "question": "¿Cuál es la sílaba tónica de «lápiz» (LÁ-piz)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La penúltima («lá»): es llana",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La última («piz»): es aguda",
+            "isCorrect": false,
+            "gentleHint": "Di la palabra en voz alta: no decimos «la-PIZ», sino «LÁ-piz»."
+          }
+        ]
+      },
+      {
+        "id": "ale-06-s2",
+        "question": "Como es llana y acaba en «z» (no es vocal, ni «n», ni «s»), ¿lleva tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "No, las palabras con «z» nunca llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "Al contrario: cualquier llana terminada en «z» lleva tilde."
+          },
+          {
+            "id": "b",
+            "text": "Sí, lleva tilde en «lá»",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-06-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "lápiz",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "lapiz",
+            "isCorrect": false,
+            "gentleHint": "Recuerda la tilde sobre la «á»."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "se derritió al sol cuando preparábamos la tarta.",
+      "options": ["azúcar", "azucar"],
+      "correctOption": "azúcar"
+    }
+  },
+  {
+    "id": "ale-07",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "césped",
+    "errorPattern": "Palabra llana con tilde terminada en -d",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El jardinero cortó el",
+      "sentenceAfter": "del campo antes del partido del sábado.",
+      "options": ["cesped", "césped"],
+      "correctOption": "césped"
+    },
+    "deducedRuleSummary": "¡Fantástico! «Césped» (CÉS-ped) es una palabra llana que termina en «d». Como no acaba en vocal, «n» ni «s», lleva tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-07-s1",
+        "question": "Pronuncia «césped» despacio: CÉS-ped. ¿Qué clase de palabra es?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Aguda, porque suena fuerte en «ped»",
+            "isCorrect": false,
+            "gentleHint": "No decimos «ces-PED», decimos «CÉS-ped»."
+          },
+          {
+            "id": "b",
+            "text": "Llana, porque suena fuerte en la penúltima sílaba («cés»)",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-07-s2",
+        "question": "Termina en «d». ¿Llevan tilde las llanas acabadas en «d»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, porque la «d» no es vocal, ni «n», ni «s»",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "No, van sin tilde",
+            "isCorrect": false,
+            "gentleHint": "Las llanas solo van sin tilde cuando terminan en vocal, «n» o «s»."
+          }
+        ]
+      },
+      {
+        "id": "ale-07-s3",
+        "question": "Entonces, ¿cuál es la opción correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "cesped",
+            "isCorrect": false,
+            "gentleHint": "Al ser llana acabada en «d», necesita tilde en la «é»."
+          },
+          {
+            "id": "b",
+            "text": "césped",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "album",
+      "correctWord": "álbum",
+      "tokens": [
+        { "text": "Guardamos" },
+        { "text": "las" },
+        { "text": "fotos" },
+        { "text": "de" },
+        { "text": "la" },
+        { "text": "excursión" },
+        { "text": "en" },
+        { "text": "un" },
+        { "text": "album", "isErrorTarget": true, "correction": "álbum" },
+        { "text": "familiar", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ale-08",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "camino",
+    "errorPattern": "Palabra llana sin tilde terminada en vocal",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "camíno",
+      "correctWord": "camino",
+      "tokens": [
+        { "text": "Seguimos" },
+        { "text": "el" },
+        { "text": "camíno", "isErrorTarget": true, "correction": "camino" },
+        { "text": "de" },
+        { "text": "piedras" },
+        { "text": "hasta" },
+        { "text": "llegar" },
+        { "text": "al" },
+        { "text": "mirador", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Muy bien! «Camino» (ca-MI-no) es llana y termina en vocal («o»). Las palabras llanas acabadas en vocal, «n» o «s» NO llevan tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-08-s1",
+        "question": "En «camino» (ca-MI-no), ¿qué posición ocupa la sílaba tónica «mi»?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La penúltima: es una palabra llana",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "La antepenúltima: es esdrújula",
+            "isCorrect": false,
+            "gentleHint": "Contando desde el final: «no» es la última y «mi» es la penúltima (llana)."
+          }
+        ]
+      },
+      {
+        "id": "ale-08-s2",
+        "question": "Si «camino» es llana y termina en la vocal «o», ¿debe llevar tilde?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Sí, todas las palabras que tienen sílaba tónica llevan tilde",
+            "isCorrect": false,
+            "gentleHint": "Todas las palabras tienen sílaba tónica, pero las llanas acabadas en vocal, «n» o «s» no llevan tilde."
+          },
+          {
+            "id": "b",
+            "text": "No, las llanas terminadas en vocal van sin tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-08-s3",
+        "question": "¿Cómo se escribe entonces?",
+        "options": [
+          {
+            "id": "a",
+            "text": "camino",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "camíno",
+            "isCorrect": false,
+            "gentleHint": "Sobra la tilde porque es llana terminada en vocal."
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "de lengua está abierto por el tema de los cuentos.",
+      "options": ["cuadérno", "cuaderno"],
+      "correctOption": "cuaderno"
+    }
+  },
+  {
+    "id": "ale-09",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "brújula",
+    "errorPattern": "Palabra esdrújula (siempre lleva tilde)",
+    "prompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "La aguja de la",
+      "sentenceAfter": "siempre señala hacia el norte.",
+      "options": ["brújula", "brujula"],
+      "correctOption": "brújula"
+    },
+    "deducedRuleSummary": "¡Bravo! «Brújula» (BRÚ-ju-la) tiene la sílaba tónica en la antepenúltima sílaba: es esdrújula, y TODAS las palabras esdrújulas llevan tilde siempre.",
+    "socraticTree": [
+      {
+        "id": "ale-09-s1",
+        "question": "Cuenta desde el final en «brújula» (BRÚ-ju-la): 1.ª «la», 2.ª «ju», 3.ª «brú». ¿Dónde cae la fuerza?",
+        "options": [
+          {
+            "id": "a",
+            "text": "En la 3.ª desde el final (antepenúltima): es esdrújula",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "En la 2.ª desde el final (penúltima): es llana",
+            "isCorrect": false,
+            "gentleHint": "No decimos «bru-JU-la», decimos «BRÚ-ju-la»."
+          }
+        ]
+      },
+      {
+        "id": "ale-09-s2",
+        "question": "¿Cuál es la regla más fácil de todas para las palabras esdrújulas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Solo llevan tilde si terminan en «n»",
+            "isCorrect": false,
+            "gentleHint": "¡Todavía más fácil! En las esdrújulas no hace falta mirar en qué letra terminan."
+          },
+          {
+            "id": "b",
+            "text": "Llevan tilde SIEMPRE, sin excepciones",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-09-s3",
+        "question": "¿Cuál es la escritura correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "brujula",
+            "isCorrect": false,
+            "gentleHint": "Al ser esdrújula, lleva tilde obligatoria en «brú»."
+          },
+          {
+            "id": "b",
+            "text": "brújula",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "click-error",
+      "errorWord": "lampara",
+      "correctWord": "lámpara",
+      "tokens": [
+        { "text": "Encendí" },
+        { "text": "la" },
+        { "text": "lampara", "isErrorTarget": true, "correction": "lámpara" },
+        { "text": "del" },
+        { "text": "escritorio" },
+        { "text": "para" },
+        { "text": "leer" },
+        { "text": "mejor", "suffix": "." }
+      ]
+    }
+  },
+  {
+    "id": "ale-10",
+    "moduleId": "agudas-llanas-esdrujulas",
+    "targetWord": "pájaro",
+    "errorPattern": "Palabra esdrújula (siempre lleva tilde)",
+    "prompt": {
+      "type": "click-error",
+      "errorWord": "pajaro",
+      "correctWord": "pájaro",
+      "tokens": [
+        { "text": "Un" },
+        { "text": "pajaro", "isErrorTarget": true, "correction": "pájaro" },
+        { "text": "azul" },
+        { "text": "cantaba" },
+        { "text": "alegremente" },
+        { "text": "en" },
+        { "text": "la" },
+        { "text": "rama" },
+        { "text": "del" },
+        { "text": "roble", "suffix": "." }
+      ]
+    },
+    "deducedRuleSummary": "¡Excelente! «Pájaro» (PÁ-ja-ro) es esdrújula porque su sílaba tónica es la antepenúltima, y por eso lleva siempre tilde.",
+    "socraticTree": [
+      {
+        "id": "ale-10-s1",
+        "question": "Pronuncia «pájaro» separando las sílabas: PÁ-ja-ro. ¿Qué lugar ocupa «pá» desde el final?",
+        "options": [
+          {
+            "id": "a",
+            "text": "La última (1.ª desde el final)",
+            "isCorrect": false,
+            "gentleHint": "Empieza contando por la derecha: «ro» (1.ª), «ja» (2.ª), «pá» (3.ª)."
+          },
+          {
+            "id": "b",
+            "text": "La antepenúltima (3.ª desde el final): es esdrújula",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      },
+      {
+        "id": "ale-10-s2",
+        "question": "¿Cuándo llevan tilde las palabras esdrújulas?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Siempre llevan tilde",
+            "isCorrect": true,
+            "gentleHint": ""
+          },
+          {
+            "id": "b",
+            "text": "Nunca llevan tilde si terminan en vocal",
+            "isCorrect": false,
+            "gentleHint": "Eso es para las llanas; las esdrújulas llevan tilde SIEMPRE."
+          }
+        ]
+      },
+      {
+        "id": "ale-10-s3",
+        "question": "¿Cuál es la palabra correcta?",
+        "options": [
+          {
+            "id": "a",
+            "text": "pajaro",
+            "isCorrect": false,
+            "gentleHint": "Le falta la tilde en la «á»."
+          },
+          {
+            "id": "b",
+            "text": "pájaro",
+            "isCorrect": true,
+            "gentleHint": ""
+          }
+        ]
+      }
+    ],
+    "reinforcementPrompt": {
+      "type": "choice-gap",
+      "sentenceBefore": "El",
+      "sentenceAfter": "revisó mi garganta y me recomendó descansar mucho.",
+      "options": ["médico", "medico"],
+      "correctOption": "médico"
+    }
+  }
+]
